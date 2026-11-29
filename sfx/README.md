@@ -45,3 +45,4 @@ with `duration_seconds` 0.5-2.5 and `prompt_influence` 0.6.
 | wind_whoosh_pinwheel.mp3 | soft gentle gust of wind whoosh with a fluttering toy pinwheel (wind/air/breeze moments) | 1.5 s | 0.5–0.7 |
 | door_knock.mp3 | three gentle knocks on a wooden front door "knock, knock, knock" | 1.5 s | 0.6–0.8 |
 | duck_quack.mp3 | cute little duck "quack, quack, quack" (three quacks) | 1.5 s | 0.5–0.7 |
+| bird_tweet.mp3 | happy little songbird "tweet tweet" chirp, cartoon (birds, winter bird feeder) | 1.5 s | 0.5–0.7 |

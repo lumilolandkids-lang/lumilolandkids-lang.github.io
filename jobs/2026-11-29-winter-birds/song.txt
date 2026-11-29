@@ -1,0 +1,11 @@
+[0.0:3.0] Oh! A little red bird! Tweet, tweet!
+[3.0:6.0] It's cold and snowy! Are you hungry?
+[6.0:9.0] Seeds for the birdie! Yum, yum, yum!
+[9.0:12.0] One little bird, two little birds!
+[12.0:15.0] Flap your wings! Flap with me!
+[15.0:18.0] Here comes one more! Tweet, tweet, tweet!
+[18.0:20.0] How many birdies? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Three! One, two, three! Yay!
+[25.0:28.0] Help the birds in winter time!
+[28.0:30.0] Bye bye, friends!

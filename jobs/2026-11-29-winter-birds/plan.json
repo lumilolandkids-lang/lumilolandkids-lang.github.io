@@ -1,0 +1,31 @@
+{
+ "idea": "Seasonal winter story (Sunday slot 2): first snow in the BACKYARD – a little RED BIRD lands on the snowy white fence right beside Baby Ava's face ('Oh! A little red bird! Tweet, tweet!'); 'It's cold and snowy! Are you hungry?'; Ava brings a little wooden bird feeder full of seeds ('Seeds for the birdie! Yum, yum, yum!'); the birds come to eat – 'One little bird, two little birds!' + copy-me 'Flap your wings! Flap with me!'; 'Here comes one more!' – three red birds in a row; she asks the viewer 'How many birdies? Hmm?' (2 s humming pause) – 'Three! One, two, three! Yay!'; lesson 'Help the birds in winter time!'. Loop: the hook framing at the fence, now with three birds, bye-bye wave.",
+ "lesson": "In cold, snowy winter we can help the little birds by giving them seeds; count the birds 1, 2, 3.",
+ "calendar": "Sunday 29 Nov 2026, New York 08:42 = slot 2 = Seasonal / holiday story (first snow of winter). Counting kept to 1-3 for toddlers.",
+ "place": "BACKYARD (reference backyard.jpg) with a thin layer of fresh snow: the white fence, the back of the pastel yellow house, the apple tree softly behind",
+ "star": "Ava",
+ "variety": {"place": "BACKYARD", "star": "Ava", "outfit": "WINTER (puffy pink jacket, yellow knitted hat with pompom, pink mittens) – the star clip kept in the curls under the hat", "last_places": ["HOUSE OUTSIDE", "SUNNY PARK", "JIMMY'S ROOM"]},
+ "characters": ["BABY AVA: a cute chubby 1-year-old baby girl with short fluffy curly brown hair, one small curly ponytail on top with a sparkly pink star hair clip, big brown eyes, rosy cheeks. wearing a puffy pink jacket, a yellow knitted hat with a pompom and pink mittens."],
+ "supporting_objects": "LITTLE RED BIRD (cute round fluffy bright red bird, small pointy red crest, tiny orange beak, big shiny black eyes) – 1, then 2, then 3; BIRD FEEDER (small light-wood tiny house with a blue roof and a little tray of seeds) – one, from shot 2 on.",
+ "shots": [
+  {"role": "HOOK", "frame": "f1 – one red bird lands on the snowy fence rail beside her face, 'oh!' gasp, mittens up; no feeder"},
+  {"role": "ITEM 1 SEEDS", "frame": "f2 – Ava holds up the bird feeder full of seeds beside her face (left), the one bird on the rail (right)"},
+  {"role": "ITEM 2 TWO BIRDS", "frame": "f3 – feeder on the fence rail beside her, TWO birds pecking seeds, Ava claps"},
+  {"role": "ITEM 3 THREE BIRDS + QUESTION", "frame": "f4 – THREE birds in a row on the rail/feeder tray, Ava points, curious 'hmm?' face"},
+  {"role": "LOOP ENDING", "frame": "f5 (edit of f4, framing of f1) – three birds in a row, feeder, Ava waves bye-bye with a big smile"}
+ ],
+ "story_order": {"bird_feeder": "f1 absent; f2 brought (held); f3-f5 on the fence", "birds": "f1 1, f2 1, f3 2, f4 3, f5 3"},
+ "learning": {
+  "goal": "Count 1, 2, 3 little birds and learn that we help birds in cold winter by giving them seeds.",
+  "target_words": ["bird", "seeds", "three", "winter"],
+  "shown_how": "Real 3D round red birds on the snowy fence: exactly 1 (hook, seeds), 2 (count), 3 (question, answer, loop) – counted in every frame at full size; one bird feeder full of seeds; snow and Ava's winter clothes show winter; no letters/numbers anywhere.",
+  "song_repeats": "bird/birdie/birds: 0:00, 0:06, 0:09 x2, 0:18, 0:25; three: 0:22 x2; one-two-three counting 0:09 and 0:22; seeds 0:06; winter 0:25",
+  "interactive_moment": "0:17.8 'How many birdies? Hmm?' + ~19.7-22.0 humming-only pause (transcription confirmed 3x) -> 'Three! One, two, three! Yay!' + cheer + confetti",
+  "copy_me": "'Flap your wings! Flap with me!' (~0:12.3) and counting along 'One, two, three!' (0:22)",
+  "fact_check": "Counts on screen match the song (1 -> 2 -> 3); seeds are real bird food; birds are not touched or held – Ava watches from a gentle distance.",
+  "modeling": "Positive: Ava is kind and gentle with wild birds, gives them seeds, does not grab them; nothing wrong to correct.",
+  "toddler_fit": "Simple words, one baby, big face, cute round birds, soft snow, calm happy pacing, nothing scary."
+ },
+ "song": "lyria-3-clip-preview, take 2 (take 1 rejected: gemini-flash-latest heard acoustic guitar twice); take 2 clean 3x, 30.1 s, mean -14.3 dB",
+ "playlist": ["Crayon Babies Songs", "Learn with Crayon Babies"]
+}

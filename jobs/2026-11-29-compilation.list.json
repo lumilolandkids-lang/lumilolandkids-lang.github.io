@@ -1,0 +1,15 @@
+{
+ "hook": {"file": "runs/compile/2026-11-25-park-sounds/final.mp4", "start": 0.0, "dur": 4.0},
+ "title": "This Week's Songs!",
+ "episodes": [
+  {"file": "runs/compile/2026-11-25-park-sounds/final.mp4", "title": "Who Says Quack?"},
+  {"file": "runs/compile/2026-11-26-letter-d/final.mp4", "title": "D Is for Dinosaur and Dog"},
+  {"file": "runs/compile/2026-11-27-open-close/final.mp4", "title": "Open and Close!"},
+  {"file": "runs/compile/2026-11-14-missing-wheel/final.mp4", "title": "My Car Can't Go!"},
+  {"file": "runs/compile/2026-11-14-float-sink/final.mp4", "title": "Float or Sink?"},
+  {"file": "runs/compile/2026-11-26-set-the-table/final.mp4", "title": "Set the Table"},
+  {"file": "runs/compile/2026-11-22-thank-you-food/final.mp4", "title": "Thank You for My Food"},
+  {"file": "runs/compile/2026-11-24-kind-puppy/final.mp4", "title": "Gentle Hands for Biscuit"},
+  {"file": "runs/compile/2026-11-25-buckle-up/final.mp4", "title": "Buckle Up Song"}
+ ]
+}

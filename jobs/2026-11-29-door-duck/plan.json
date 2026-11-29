@@ -1,0 +1,79 @@
+{
+ "idea": "Sunday review song (slot 1) – Letter D again in a NEW story at the Crayon House front porch (HOUSE OUTSIDE, Jimmy in HOME onesie on the top front step before the round red door with the star-shaped window): hook 'Wow! Hello again, letter D!' – the big orange foam letter D bounces up the stone path and pops up beside Baby Jimmy's face, he gasps; chorus 'D, D, D! Duh, duh, duh!'; 'D is for door! Knock, knock, knock!' – Jimmy stands and knocks on the red front door + copy-me 'Knock with me!'; 'D is for duck! Quack, quack, quack!' – a little white duck waddles up onto the step beside him + copy-me 'Flap your wings! Flap with me!'; question to the viewer 'Door and duck... what letter? Hmm?' (2 s humming pause) – 'D! D! D! Yay!'; review 'D says duh, duh, duh!'. Loop: hook framing again, the D and the duck on the step, bye-bye wave. Reviews the week's letter D (26 Nov) with two NEW D words, and ties in the week's duck 'quack' (25 Nov) and open/close door idea (27 Nov).",
+ "lesson": "Review of the letter D: its name, its sound 'duh' and two new D words – door and duck.",
+ "calendar": "Sunday 29 Nov 2026, New York 04:42 = slot 1 = Review song of the week's best learning word in a NEW story. This week's letter: D (26 Nov, dinosaur & dog) -> review with door & duck. Letter series continues with E on Thursday.",
+ "place": "HOUSE OUTSIDE (reference house.jpg): the top front step of the small porch, the round red front door with the star-shaped window behind him, lanterns and white flower pots",
+ "star": "Jimmy",
+ "variety": {
+  "place": "HOUSE OUTSIDE",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie with yellow star) – matches the sheet",
+  "last_places": [
+   "SUNNY PARK",
+   "JIMMY'S ROOM",
+   "PLAYROOM"
+  ]
+ },
+ "characters": [
+  "BABY JIMMY: a cute chubby 1-year-old baby boy with fluffy curly ginger hair, big blue eyes, light freckles, rosy cheeks. wearing a light blue short-sleeve onesie with a small yellow star, barefoot."
+ ],
+ "supporting_objects": "BIG LETTER D (chunky bright orange soft foam capital D, same as 26 Nov), LITTLE DUCK (cute round fluffy white duck, bright orange beak, orange webbed feet, big shiny black eyes – same as 25 Nov) – one each.",
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1 – D pops up in the air beside his face, wow gasp; no duck"
+  },
+  {
+   "role": "ITEM 1 DOOR",
+   "frame": "f2 – Jimmy standing, knocking on the red door with one fist, D on the porch floor at the left; no duck"
+  },
+  {
+   "role": "ITEM 2 DUCK",
+   "frame": "f3 – sitting on the step, duck on his left, D on his right, flapping arms like wings"
+  },
+  {
+   "role": "REVIEW + QUESTION",
+   "frame": "f4 – duck left, D right, Jimmy points at the D, curious face"
+  },
+  {
+   "role": "LOOP ENDING",
+   "frame": "f5 – edit of f1: same framing, D on the step right, duck left, bye-bye wave"
+  }
+ ],
+ "story_order": {
+  "letter D": "from shot 1",
+  "door": "part of the place (always there)",
+  "duck": "absent shots 1-2, from shot 3"
+ },
+ "learning": {
+  "goal": "Review the letter D: say its name and sound 'duh' and learn two new D words – door and duck.",
+  "target_words": [
+   "D",
+   "duh",
+   "door",
+   "duck"
+  ],
+  "shown_how": "One big orange 3D foam letter D (correct orientation, checked at full size) in every shot; the round red front door being knocked on; one white duck from shot 3; no other letters anywhere.",
+  "song_repeats": "D: 0:00, 0:03 x3, 0:06, 0:12, 0:18, 0:22 x3, 0:24; duh: 0:03 x3, 0:24 x3; door 0:06, 0:18; duck 0:12, 0:18 (transcription: lines land ~0.5 s early)",
+  "interactive_moment": "0:17.6 'Door and duck... what letter? Hmm?' + ~0:20.3-0:22 wordless humming pause (confirmed by transcription twice) -> 'D! D! D! Yay!' + cheer + confetti",
+  "copy_me": "'Knock with me! Knock, knock, knock!' (~0:08.5) and 'Flap your wings! Flap with me!' (~0:14)",
+  "fact_check": "Door and duck both start with the letter D (sound /d/ 'duh'); ducks say quack; D upright and not mirrored in all 5 frames; f1-f2 only D, f3-f5 D + exactly one duck.",
+  "modeling": "Positive: Jimmy knocks gently on his own front door, is gentle and friendly with the duck; nothing wrong to correct.",
+  "toddler_fit": "Simple words, one baby, big face, his own house, a cute round duck, soft knocking, nothing scary."
+ },
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 1, 30.3 s, mean -14.3 dB; gemini-flash-latest instrument check clean twice (no pitched instruments, no drum kit); pause confirmed",
+  "lyrics_file": "song_prompt.txt"
+ },
+ "frames_note": "Nano Banana 2 via Gemini API (gemini-3.1-flash-image-preview, 9:16 2K, 0 ViewMax credits). f1 first take too wide (full body) -> regenerated tighter; f2 first take ignored the knock (prompt tail said 'sits on the step') -> regenerated with its own tail; f5 first take had TWO letter D -> regenerated. Faces side-by-side with jimmy.png OK. C1 refused the original hook frame f1 three times (instant internal_error, refunded; a 1 s probe of an old frame passed, f3 passed) -> new hook frame f1b (same scene, clapping instead of the open-mouth gasp) accepted. Shots 2,4,5,1 as frames-to-video (start frame = first AND last frame) kept the close framing; shot 3 image-to-video widened the shot and added a striped awning -> cropped 1.3-1.45x.",
+ "sfx_new": [
+  "sfx/door_knock.mp3",
+  "sfx/duck_quack.mp3"
+ ],
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ],
+ "title": "Wow! Hello Again, Letter D! 🦆 D Is for Door & Duck | Learn ABC with Baby Jimmy | Crayon Babies"
+}

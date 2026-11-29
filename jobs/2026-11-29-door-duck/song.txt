@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! Hello again, letter D!
+[3.0:6.0] D, D, D! Duh, duh, duh!
+[6.0:9.0] D is for door! Knock, knock, knock!
+[9.0:12.0] Knock with me! Knock, knock, knock!
+[12.0:15.0] D is for duck! Quack, quack, quack!
+[15.0:18.0] Flap your wings! Flap with me!
+[18.0:20.0] Door and duck... what letter? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:24.0] D! D! D! Yay!
+[24.0:27.0] D says duh, duh, duh!
+[27.0:30.0] Bye bye, friends!

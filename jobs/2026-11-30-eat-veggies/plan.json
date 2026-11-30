@@ -1,0 +1,30 @@
+{
+ "idea": "Healthy habits – EAT YOUR VEGGIES (Monday slot 2; GRANDMA'S FARM vegetable garden bed, Ava in HOME outfit kneeling behind a wooden raised bed): hook 'Wow! A little green tree?' – a big green broccoli pops up out of the soil right beside Baby Ava's face and she gasps; gentle funny mistake corrected: 'No, it's broccoli! Crunch, crunch, crunch!' (she pulls it out and holds it up); 'Tomato, tomato! Red and round!' (one shiny red tomato); 'Green peas in a pod! One, two, three!' (an open pod with exactly three peas, counted); chorus 'Eat your veggies! Grow big and strong!'; copy-me 'Veggies make me strong! Show your muscles!' (she flexes both arms); question to the viewer 'Which one is broccoli? Hmm?' (2 s humming pause) – 'Broccoli! The little green tree! Yay!'. Loop: the hook framing with broccoli, tomato and pea pod in a neat row on the soil, bye-bye wave.",
+ "lesson": "Eat your veggies – they help you grow big and strong.",
+ "place": "GRANDMA'S FARM",
+ "star": "Ava",
+ "characters": {"Ava": "HOME outfit (soft yellow dress with ruffle sleeves and a small pink flower)"},
+ "variety": {"place": "GRANDMA'S FARM", "star": "Ava", "outfit": "HOME (yellow ruffle-sleeve dress, pink star clip)", "last_places": ["THE BEACH", "SUNNY PARK", "BACKYARD"]},
+ "learning": {
+  "goal": "Name three vegetables (broccoli, tomato, peas) and learn the healthy habit: eat your veggies to grow big and strong.",
+  "target_words": ["veggies", "broccoli", "tomato", "peas"],
+  "shown_how": "one big green broccoli, one round red tomato, one open pea pod with exactly 3 peas – each held big beside Ava's face in its own shot, then all three in a neat row",
+  "song_repeats": "veggies 0:12, 0:15, 0:25 (3x); broccoli 0:03, 0:18, 0:22 (3x)",
+  "interactive_moment": "0:18.2 'Which one is broccoli? Hmm?' – humming pause 19.9-21.8 – answer 0:21.9",
+  "fact_check": "broccoli green, tomato red with green stem, pea pod with exactly 3 peas (counted in frame f4 and f5 at full res); 'one, two, three' matches 3 peas",
+  "modeling": "Ava happily picks and tastes vegetables; the funny mistake 'a little green tree?' is corrected right away ('No, it's broccoli!')",
+  "toddler_fit": "simple words, one item per line, calm bright farm garden, face big, nothing scary",
+  "fun_mechanics": ["surprise + gentle funny mistake (little green tree?)", "say it with me chorus", "copy-me: show your muscles", "interactive question + pause", "count the peas 1-2-3"]
+ },
+ "story_order": {"broccoli": "shots 1-5", "tomato": "absent 1-2, held 3, present 4-5", "peas": "absent 1-3, held 4, present 5"},
+ "shots": [
+  {"role": "HOOK", "frame": "f1c", "motion": "broccoli wiggles up with sparkles, Ava gasps, bounces, wiggles hands"},
+  {"role": "item 1 broccoli", "frame": "f2", "motion": "lifts broccoli up and down, nods, pretend crunchy bite, giggles"},
+  {"role": "item 2 tomato", "frame": "f3", "motion": "bounces the tomato beside her cheek, nods, raises it proudly"},
+  {"role": "item 3 peas", "frame": "f4", "motion": "wiggles pod, taps the three peas one by one"},
+  {"role": "LOOP ENDING + copy-me muscles", "frame": "f5", "motion": "waves bye-bye, flexes both arms, waves again"}
+ ],
+ "song": "lyria-3-clip-preview take 1 of 2 (both clean); see song_prompt.txt",
+ "title": "Wow! A Little Green Tree? 🥦 Eat Your Veggies with Baby Ava | Healthy Habits | Crayon Babies",
+ "playlist": ["Crayon Babies Songs", "Good Habits for Kids"]
+}

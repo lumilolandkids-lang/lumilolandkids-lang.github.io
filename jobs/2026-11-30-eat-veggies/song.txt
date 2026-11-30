@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! A little green tree?
+[3.0:6.0] No, it's broccoli! Crunch, crunch, crunch!
+[6.0:9.0] Tomato, tomato! Red and round!
+[9.0:12.0] Green peas in a pod! One, two, three!
+[12.0:15.0] Eat your veggies! Grow big and strong!
+[15.0:18.0] Veggies make me strong! Show your muscles!
+[18.0:20.0] Which one is broccoli? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Broccoli! The little green tree! Yay!
+[25.0:28.0] Eat your veggies! Grow big and strong!
+[28.0:30.0] Bye bye, friends!

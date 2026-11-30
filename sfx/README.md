@@ -46,3 +46,4 @@ with `duration_seconds` 0.5-2.5 and `prompt_influence` 0.6.
 | door_knock.mp3 | three gentle knocks on a wooden front door "knock, knock, knock" | 1.5 s | 0.6–0.8 |
 | duck_quack.mp3 | cute little duck "quack, quack, quack" (three quacks) | 1.5 s | 0.5–0.7 |
 | bird_tweet.mp3 | happy little songbird "tweet tweet" chirp, cartoon (birds, winter bird feeder) | 1.5 s | 0.5–0.7 |
+| veggie_crunch.mp3 | one crunchy bite into a raw vegetable, crunch crunch (broccoli, carrot, apple bites) | 1.2 s | 0.7 |

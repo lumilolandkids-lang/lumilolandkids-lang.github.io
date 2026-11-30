@@ -1,0 +1,21 @@
+{
+ "pitched_instruments": [],
+ "drum_kit": false,
+ "voices_claps_handdrum_only": true,
+ "singer": "adult",
+ "transcript": [
+  {"start": 0.0, "end": 2.8, "text": "Oh no! Where are my toes?"},
+  {"start": 2.8, "end": 5.8, "text": "Peekaboo! There you are, toes!"},
+  {"start": 5.8, "end": 8.7, "text": "Ten little fingers, count with me:"},
+  {"start": 8.7, "end": 13.2, "text": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10."},
+  {"start": 13.2, "end": 15.6, "text": "Ten little toes, count some more:"},
+  {"start": 15.6, "end": 20.8, "text": "11, 12, 13, 14, 15, 16, 17, 18, 19, 20."},
+  {"start": 20.8, "end": 22.4, "text": "Fingers and toes, how many?"},
+  {"start": 22.4, "end": 25.1, "text": "Hmm, hmm hmm hmm, hmm hmm hmm."},
+  {"start": 25.1, "end": 28.0, "text": "20! Ten and ten! Yay!"},
+  {"start": 28.0, "end": 30.0, "text": "Bye-bye, friends!"}
+ ],
+ "numbers_in_order_1_to_20": true,
+ "missing_or_wrong_numbers": [],
+ "silent_pause_after_question": "22.4-25.1"
+}

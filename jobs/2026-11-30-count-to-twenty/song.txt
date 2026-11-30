@@ -1,0 +1,10 @@
+[0.0:3.0] Oh no! Where are my toes?
+[3.0:6.0] Peekaboo! There you are, toes!
+[6.0:8.0] Ten little fingers! Count with me!
+[8.0:13.0] One, two, three, four, five, six, seven, eight, nine, ten!
+[13.0:15.0] Ten little toes! Count some more!
+[15.0:21.0] Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty!
+[21.0:23.0] Fingers and toes! How many? Hmm?
+[23.0:25.0] Hmm-hmm, hmm-hmm...
+[25.0:28.0] Twenty! Ten and ten! Yay!
+[28.0:30.0] Bye bye, friends!

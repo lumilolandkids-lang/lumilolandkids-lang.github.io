@@ -1,0 +1,71 @@
+{
+ "idea": "Numbers & counting – COUNT TO 20 with fingers and toes (Monday slot 1; next step after count-to-10; THE BEACH, Jimmy in OUTDOOR t-shirt + navy shorts, sneakers off, barefoot): hook 'Oh no! Where are my toes?' – both feet are buried under little mounds of golden sand and Jimmy gasps; 'Peekaboo! There you are, toes!' – his toes pop up out of the sand; 'Ten little fingers! Count with me!' – hands up beside his face, fingers wiggling, 'One … ten!'; 'Ten little toes! Count some more!' – toes wiggle while he claps, 'Eleven … twenty!'; he asks the viewer 'Fingers and toes! How many? Hmm?' (2 s humming pause) – 'Twenty! Ten and ten! Yay!' + confetti. Loop: back to the feet hidden in the sand mounds, bye-bye wave.",
+ "lesson": "Count from 1 to 20 in order; ten fingers and ten toes – ten and ten make twenty.",
+ "place": "THE BEACH (text block, section 4)",
+ "star": "Jimmy",
+ "calendar": "Monday slot 1 (NY 04:42) = Numbers & counting. Series: count-to-5 (2 Nov tower, 20 Nov pumpkins) -> count-to-10 (23 Nov oranges) -> now 1-20 (LEARNING.md: 1-10 in order, then 1-20). Fingers and toes make 20 concrete on the child's own body (no props to miscount).",
+ "variety": {
+  "place": "THE BEACH",
+  "star": "Jimmy",
+  "outfit": "OUTDOOR (light blue star t-shirt, navy shorts; white sneakers with yellow laces taken off beside him, barefoot)",
+  "last_places": [
+   "BACKYARD",
+   "HOUSE OUTSIDE",
+   "LIVING ROOM"
+  ]
+ },
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1 – feet buried under two sand mounds, big 'oh no!' gasp; motion: feet pop out, toes wiggle"
+  },
+  {
+   "role": "FINGERS 1-10",
+   "frame": "f2 – both hands up beside face, ten fingers spread"
+  },
+  {
+   "role": "TOES 11-20",
+   "frame": "f3 – ten toes big in front, clapping at chest"
+  },
+  {
+   "role": "QUESTION",
+   "frame": "f4 – finger on chin 'How many? Hmm?', then arms up + clap"
+  },
+  {
+   "role": "LOOP ENDING",
+   "frame": "f5 – edit of f1, feet hidden in the sand again, bye-bye wave"
+  }
+ ],
+ "learning": {
+  "goal": "Count 1 to 20 in order using 10 fingers and 10 toes.",
+  "target_words": [
+   "twenty",
+   "ten",
+   "fingers",
+   "toes"
+  ],
+  "shown_how": "Hands up with all ten fingers spread (5+5, checked at full res); bare feet in front with ten toes (5+5, checked); toe close-up on 'ten little toes'.",
+  "song_repeats": "'ten' 4x (ten little fingers / ten / ten little toes / ten and ten), 'twenty' 3x (count, answer x2 'Twenty! Ten and ten'), fingers/toes 3x each incl. question",
+  "interactive_moment": "0:20.8-0:22.4 'Fingers and toes! How many? Hmm?' + question boing, humming pause 22.4-25.1 (Gemini transcript), answer 25.1 'Twenty! Ten and ten! Yay!' + cheer + confetti",
+  "copy_me": "'Count with me!' – wiggle your fingers / toes and count along; clap",
+  "fact_check": "Song take 2: all numbers 1-20 sung in order, none skipped or repeated (Gemini flash transcription, judged twice). Takes 1 and 3 rejected (skipped 2/16, repeated 18/19). Frames: 5 fingers per hand, 5 toes per foot verified on full-resolution crops.",
+  "modeling": "Happy barefoot play at the beach, sneakers neatly beside him; nothing unsafe.",
+  "toddler_fit": "One baby, big face, simple number words, calm sunny beach, peekaboo surprise, nothing scary.",
+  "story_order": {
+   "toes": "hidden in sand 0-2.7 s (hook) -> pop out at the 'Peekaboo' line -> visible through counting -> hidden again in the loop shot"
+  }
+ },
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 2 of 3, instrument judge clean twice (voices/claps/hand drum only)",
+  "file": "song_prompt.txt"
+ },
+ "sfx": [
+  "sfx/sparkle_chime.mp3",
+  "sfx/toddlers_gasp.mp3",
+  "sfx/pop.mp3",
+  "sfx/question_boing.mp3",
+  "sfx/toddlers_cheer_clap.mp3"
+ ],
+ "frames_note": "Nano Banana 2 (gemini-3.1-flash-image-preview) via Gemini API, 0 ViewMax credits; C1 input = 1080x1920 crops fNc.jpg (raw GitHub URLs). 5 C1 shots, all accepted first try, no redo = 100 credits."
+}

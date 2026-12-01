@@ -1,0 +1,92 @@
+{
+ "idea": "Feelings & kindness – SAYING SORRY (Tuesday slot 2; KITCHEN, Ava in HOME yellow dress on the round pastel rainbow rug with Biscuit the puppy): hook 'Oops! Oh no! Biscuit's food!' – Ava's yellow ball has bumped Biscuit's light blue bowl, it lies tipped over with the puppy food spilled across the rug, big gasp; 'My ball went bump! The bowl fell down!'; she puts her hand on her heart: 'I'm sorry, Biscuit! I'm sorry!' + copy-me 'Hand on your heart! Say sorry with me!' and gently pats Biscuit; she makes it right: 'I can help! Pick, pick, pick!' – puts the food back into the upright bowl; 'Back in the bowl! All better now!' – Biscuit eats happily, she claps; question to the viewer 'What do we say? Hmm?' (2 s humming pause) – 'I'm sorry! Yay! Good job!'; lesson 'Say sorry, then help! Wag, wag, wag!'. Loop: the hook framing again, the bowl upright and full beside the yellow ball, bye-bye wave.",
+ "lesson": "When we make a mistake (even by accident) we say \"I'm sorry\" and then help to make it right.",
+ "calendar": "Tuesday slot 2 – Feelings & kindness (sorry; sharing 10 Nov, please/thank you 3 Nov, kind to animals 24 Nov done before)",
+ "place": "KITCHEN",
+ "star": "Ava",
+ "characters": {
+  "Ava": "HOME outfit (soft yellow dress)",
+  "Biscuit": "family puppy (Tue slot 2 may add Biscuit)"
+ },
+ "variety": {
+  "place": "KITCHEN",
+  "star": "Ava",
+  "outfit": "HOME (yellow dress)",
+  "extra": "Biscuit the puppy",
+  "last_places": [
+   "THE LIBRARY",
+   "GRANDMA'S FARM",
+   "GRANDMA'S FARM"
+  ]
+ },
+ "supporting_objects": {
+  "BISCUIT'S BOWL": "ONE small round plain light BLUE puppy food bowl",
+  "PUPPY FOOD": "small round light-brown dry kibble pieces",
+  "AVA'S BALL": "ONE small shiny plain YELLOW ball"
+ },
+ "learning": {
+  "goal": "Say \"I'm sorry\" after a mistake, then help make it right.",
+  "target_words": [
+   "oops",
+   "sorry",
+   "help"
+  ],
+  "shown_how": "the tipped bowl and spilled food (mistake) → Ava with her hand on her heart says sorry → she puts the food back into the upright bowl → full bowl, happy puppy",
+  "song_repeats": "sorry 0:06 (x2), 0:09, 0:22, 0:25 (5x); help 0:12, 0:25; oops 0:00",
+  "interactive_moment": "0:17.4 'What do we say? Hmm?' – humming pause ~18.9-21.5 – answer 'I'm sorry!' 21.5",
+  "copy_me": "'Hand on your heart! Say sorry with me!' (0:09) – hand on your heart",
+  "fact_check": "one bowl, one ball, one puppy; spilled shots 1-2, being refilled shot 3, full + clean rug shots 4-5 (story order checked in frames)",
+  "modeling": "the accident is gently corrected in the same video: Ava apologises kindly, pats Biscuit gently and fixes the mess herself",
+  "toddler_fit": "simple words, an everyday small accident, nothing scary, faces big, calm bright kitchen",
+  "fun_mechanics": [
+   "surprise/problem hook (oops!)",
+   "copy-me: hand on your heart",
+   "say it with me: sorry x5",
+   "interactive question + pause",
+   "loop ending"
+  ]
+ },
+ "story_order": {
+  "spilled food": "shots 1-2 spilled, shot 3 being picked up (some left), shots 4-5 rug clean",
+  "bowl": "shots 1-2 tipped, shot 3 upright filling, shots 4-5 upright full"
+ },
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1 (prompts/f1b.txt)",
+   "motion": "s1"
+  },
+  {
+   "role": "sorry – hand on heart",
+   "frame": "f2",
+   "motion": "s2"
+  },
+  {
+   "role": "help – food back in bowl",
+   "frame": "f3",
+   "motion": "s3"
+  },
+  {
+   "role": "all better – puppy eats, clap",
+   "frame": "f4",
+   "motion": "s4"
+  },
+  {
+   "role": "LOOP ENDING + bye",
+   "frame": "f5 (edit of f1)",
+   "motion": "s5"
+  }
+ ],
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 1, 29.9 s; gemini-flash-latest judged twice: no pitched instruments, no drum kit",
+  "lyrics_file": "song_prompt.txt"
+ },
+ "frames_note": "f1 first via ViewMax nano-banana-2 (8 credits, polka-dot dress + too wide → rejected); f1b + f2-f5 via Gemini API gemini-3.1-flash-image (0 ViewMax credits), side-by-side with eva.png OK; C1 input = 1080x1920 crops fNc.jpg (raw GitHub URLs).",
+ "title": "Oops! Oh No, Biscuit's Food! 🐶 Say Sorry with Baby Ava | Kindness for Kids | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Good Habits for Kids"
+ ],
+ "description": "Oops! Baby Ava's ball bumps Biscuit's bowl and the puppy food spills all over the kitchen rug! 🐶 Sing along with Ava as she says \"I'm sorry, Biscuit!\" and helps put everything back.\n\n🎬 What happens in this video:\n😮 \"Oops! Oh no! Biscuit's food!\" – the bowl fell down!\n💛 \"I'm sorry, Biscuit! I'm sorry!\" – hand on your heart, say sorry with me!\n🥣 \"I can help! Pick, pick, pick!\" – back in the bowl!\n👏 All better now – Biscuit is happy again!\n🤔 \"What do we say?\" – can you say it? I'm sorry! Yay!\n👋 Say sorry, then help! Wag, wag, wag! Bye bye, friends!\n\n📚 Kids learn: saying sorry • oops • I'm sorry • I can help • making it right • kindness to pets\n\n🎶 Voices only: children singing, humming and clapping with a soft hand drum – no other musical instruments.\n\nA gentle kindness song for toddlers and preschoolers: when Baby Ava makes a little mistake, she puts her hand on her heart, says sorry to Biscuit the puppy and then helps to clean up. Little ones learn the words \"I'm sorry\" and that saying sorry and helping makes everyone happy again. Practice together: put your hand on your heart and say \"I'm sorry!\"\n\nKids cartoon • Sorry song for kids • Feelings and kindness • Good habits for kids • Good manners for toddlers • Nursery rhymes • Kids songs • Learn English for kids • Baby Ava • Crayon Babies\n\n🔔 Subscribe to Crayon Babies for new stories and songs every day!"
+}

@@ -1,0 +1,11 @@
+[0.0:3.0] Oops! Oh no! Biscuit's food!
+[3.0:6.0] My ball went bump! The bowl fell down!
+[6.0:9.0] I'm sorry, Biscuit! I'm sorry!
+[9.0:12.0] Hand on your heart! Say sorry with me!
+[12.0:15.0] I can help! Pick, pick, pick!
+[15.0:18.0] Back in the bowl! All better now!
+[18.0:20.0] What do we say? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] I'm sorry! Yay! Good job!
+[25.0:28.0] Say sorry, then help! Wag, wag, wag!
+[28.0:30.0] Bye bye, friends!

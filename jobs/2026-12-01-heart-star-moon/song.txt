@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! A big red heart!
+[3.0:6.0] Heart, heart, heart! Say it with me!
+[6.0:9.0] Star, star, star! A yellow star!
+[9.0:12.0] Twinkle, twinkle! Wiggle your fingers!
+[12.0:15.0] Moon, moon, moon! A little blue moon!
+[15.0:18.0] Shapes, shapes! Clap with me!
+[18.0:20.0] Where is the star? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] There it is! The star! Yay!
+[25.0:28.0] Heart and star and moon!
+[28.0:30.0] Bye bye, friends!

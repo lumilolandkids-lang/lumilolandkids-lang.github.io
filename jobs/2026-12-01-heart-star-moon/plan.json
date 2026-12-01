@@ -1,0 +1,86 @@
+{
+ "idea": "Colors & shapes – shapes #3 (Tuesday slot 1; THE LIBRARY story corner, Jimmy in HOME onesie sitting on a soft round light green rug): hook 'Wow! A big red heart!' – a big soft RED HEART cushion tumbles down and bounces in the air right beside Jimmy's cheek with sparkles, big gasp; say-it-with-me 'Heart, heart, heart! Say it with me!' (he holds the heart); 'Star, star, star! A yellow star!' (five-pointed yellow star cushion) + copy-me 'Twinkle, twinkle! Wiggle your fingers!'; 'Moon, moon, moon! A little blue moon!' (blue crescent cushion); chorus 'Shapes, shapes! Clap with me!'; question to the viewer 'Where is the star? Hmm?' (2 s humming pause) – 'There it is! The star! Yay!'; 'Heart and star and moon!'. Loop: the hook framing again, now the three cushions in a neat row on the rug, bye-bye wave.",
+ "lesson": "Three shapes: heart, star (five points) and moon (crescent).",
+ "calendar": "Tuesday slot 1 – Colors & shapes (shapes after circle/square/triangle on 3 + 13 Nov)",
+ "place": "THE LIBRARY",
+ "star": "Jimmy",
+ "characters": {
+  "Jimmy": "HOME outfit (light blue short-sleeve onesie with a small yellow star, barefoot)"
+ },
+ "variety": {
+  "place": "THE LIBRARY",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie)",
+  "last_places": [
+   "GRANDMA'S FARM",
+   "THE BEACH",
+   "BACKYARD"
+  ]
+ },
+ "supporting_objects": {
+  "RED HEART": "ONE big soft plush bright RED heart-shaped cushion, a perfect simple symmetrical heart shape, about as big as Jimmy's head.",
+  "YELLOW STAR": "ONE big soft plush bright YELLOW star-shaped cushion with EXACTLY FIVE rounded points, about as big as Jimmy's head.",
+  "BLUE MOON": "ONE big soft plush bright BLUE crescent-moon-shaped cushion, a smooth curved crescent with two pointed tips, about as big as Jimmy's head."
+ },
+ "learning": {
+  "goal": "Name three shapes: heart, star and moon.",
+  "target_words": [
+   "heart",
+   "star",
+   "moon",
+   "shapes"
+  ],
+  "shown_how": "one big plush cushion per shape (red heart, yellow five-point star, blue crescent moon), each held big beside Jimmy's face in its own shot, then all three in a neat row on the rug",
+  "song_repeats": "heart 0:00, 0:03 (x3), 0:25; star 0:06 (x3), 0:18, 0:22, 0:25; moon 0:12 (x3), 0:25; shapes 0:15 (x2)",
+  "interactive_moment": "0:18.0 'Where is the star? Hmm?' – humming pause ~19.8-22.2 – answer 0:22.2",
+  "fact_check": "heart = two bumps + one point; star = exactly 5 points (checked f3, f4, f5); moon = crescent; one of each, counts checked in every frame",
+  "modeling": "Jimmy names each shape, invites the child to say it, copy the twinkle fingers and clap, and to find the star",
+  "toddler_fit": "simple one-word shape names, soft plush cushions, calm bright library corner, face big, nothing scary",
+  "fun_mechanics": [
+   "surprise hook (heart falls and bounces)",
+   "say it with me",
+   "copy-me: twinkle fingers + clap",
+   "interactive question + pause",
+   "loop ending"
+  ]
+ },
+ "story_order": {
+  "heart": "shots 1-5",
+  "star": "absent 1-2, held 3, present 4-5",
+  "moon": "absent 1-3, held 4, present 5"
+ },
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1",
+   "motion": "heart bounces in the air beside his cheek with sparkles, gasp, bounce, wiggle hands, clap"
+  },
+  {
+   "role": "item 1 heart",
+   "frame": "f2",
+   "motion": "holds the heart beside his cheek, bounces it up and down, sways, giggles"
+  },
+  {
+   "role": "item 2 star + twinkle fingers",
+   "frame": "f3",
+   "motion": "lifts the star up and down, then wiggles fingers like twinkling stars"
+  },
+  {
+   "role": "item 3 moon",
+   "frame": "f4",
+   "motion": "rocks the moon gently side to side, nods, smiles"
+  },
+  {
+   "role": "LOOP ENDING + question",
+   "frame": "f5 (edit of f1)",
+   "motion": "points at the yellow star in the row, claps, waves bye-bye"
+  }
+ ],
+ "song": "lyria-3-clip-preview take 1 of 2 (both judged clean twice by gemini-flash-latest); see song_prompt.txt",
+ "budget": "frames: f1 2K 8 cr, f2-f5 1K 0 cr; shots: 5 x C1 8 s 768P = 80 cr",
+ "title": "Wow! A Big Red Heart! ❤️ Learn Shapes with Baby Jimmy | Heart, Star, Moon | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

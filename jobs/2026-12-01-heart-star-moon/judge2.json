@@ -1,0 +1,94 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "singer": "adult",
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Wow!"
+    },
+    {
+      "start": 0.8,
+      "end": 2.5,
+      "text": "A big red heart."
+    },
+    {
+      "start": 2.5,
+      "end": 4.1,
+      "text": "Heart, heart, heart."
+    },
+    {
+      "start": 4.1,
+      "end": 5.8,
+      "text": "Say it with me."
+    },
+    {
+      "start": 5.8,
+      "end": 7.3,
+      "text": "Star, star, star."
+    },
+    {
+      "start": 7.3,
+      "end": 9.1,
+      "text": "A yellow star."
+    },
+    {
+      "start": 9.1,
+      "end": 10.7,
+      "text": "Twinkle, twinkle."
+    },
+    {
+      "start": 10.7,
+      "end": 12.3,
+      "text": "Wiggle your fingers."
+    },
+    {
+      "start": 12.3,
+      "end": 13.9,
+      "text": "Moon, moon, moon."
+    },
+    {
+      "start": 13.9,
+      "end": 15.6,
+      "text": "A little blue moon."
+    },
+    {
+      "start": 15.6,
+      "end": 17.2,
+      "text": "Shapes, shapes."
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Clap with me."
+    },
+    {
+      "start": 18.2,
+      "end": 19.3,
+      "text": "Where is the star?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "There it is! The star!"
+    },
+    {
+      "start": 23.9,
+      "end": 24.9,
+      "text": "Yay!"
+    },
+    {
+      "start": 24.9,
+      "end": 28.1,
+      "text": "Heart and star and moon!"
+    },
+    {
+      "start": 28.1,
+      "end": 29.8,
+      "text": "Bye-bye, friends!"
+    }
+  ],
+  "wordless_pause_after_question": "19.3-21.9"
+}

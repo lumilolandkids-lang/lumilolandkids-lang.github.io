@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! A little penguin!
+[3.0:6.0] Penguin, penguin! Squawk, squawk, squawk!
+[6.0:9.0] Waddle, waddle! Waddle with me!
+[9.0:12.0] Seal, seal! Arf, arf, arf!
+[12.0:15.0] Clap, clap, clap! Clap like a seal!
+[15.0:18.0] Owl, owl! Hoo, hoo, hoo!
+[18.0:20.0] Who says hoo? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] The owl! Hoo, hoo! Yay!
+[25.0:28.0] Penguin, seal and owl!
+[28.0:30.0] Bye bye, friends!

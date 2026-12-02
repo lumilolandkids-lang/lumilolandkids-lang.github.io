@@ -1,0 +1,64 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "singer": "adult",
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Wow! A little penguin."
+    },
+    {
+      "start": 2.5,
+      "end": 5.6,
+      "text": "Penguin, penguin, squawk, squawk, squawk."
+    },
+    {
+      "start": 5.6,
+      "end": 8.7,
+      "text": "Waddle, waddle, waddle with me."
+    },
+    {
+      "start": 8.7,
+      "end": 11.7,
+      "text": "Seal, seal, arf, arf, arf."
+    },
+    {
+      "start": 11.7,
+      "end": 14.8,
+      "text": "Clap, clap, clap, clap like a seal."
+    },
+    {
+      "start": 14.8,
+      "end": 18.0,
+      "text": "Owl, owl, hoo, hoo, hoo."
+    },
+    {
+      "start": 18.0,
+      "end": 19.9,
+      "text": "Who says hoo?"
+    },
+    {
+      "start": 19.9,
+      "end": 22.1,
+      "text": "Hmm... hmm-hmm-hmm-hmm-hmm..."
+    },
+    {
+      "start": 22.1,
+      "end": 24.8,
+      "text": "The owl! Hoo-hoo! Yay!"
+    },
+    {
+      "start": 24.8,
+      "end": 28.0,
+      "text": "Penguin, seal, and owl."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Bye-bye, friends!"
+    }
+  ],
+  "wordless_pause_after_question": "19.9-22.1"
+}

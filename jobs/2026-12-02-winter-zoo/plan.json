@@ -1,0 +1,37 @@
+{
+ "idea": "Animals & their sounds #4 – winter animals (Wednesday slot 1; THE ZOO, a snowy winter corner, Jimmy in WINTER outfit sitting in the snow by a low wooden fence and a flat snowy rock): hook 'Wow! A little penguin!' – a little penguin pops up onto the snowy rock right beside Jimmy with a puff of sparkly snow, big gasp; 'Penguin, penguin! Squawk, squawk, squawk!' + copy-me 'Waddle, waddle! Waddle with me!' (Jimmy sways with arms out like flippers); a little grey seal claps its flippers – 'Seal, seal! Arf, arf, arf!' + copy-me 'Clap, clap, clap! Clap like a seal!'; a snowy owl lands with a flutter – 'Owl, owl! Hoo, hoo, hoo!'; question to the viewer 'Who says hoo? Hmm?' (2 s humming pause) – 'The owl! Hoo, hoo! Yay!'; review 'Penguin, seal and owl!'. Loop: the hook framing again, now penguin, seal and owl in a neat row on the rock, bye-bye wave.",
+ "lesson": "Three winter animals and their sounds: the penguin squawks (and waddles), the seal says arf, the owl says hoo.",
+ "calendar": "Wednesday slot 1 – Animals & their sounds / nature (after farm 4 Nov, zoo 11 Nov, park pond 25 Nov); seasonal December winter",
+ "place": "THE ZOO",
+ "star": "Jimmy",
+ "characters": {"Jimmy": "WINTER outfit (puffy light blue jacket, yellow knitted hat with a pompom, yellow mittens)"},
+ "variety": {"place": "THE ZOO", "star": "Jimmy", "outfit": "WINTER", "last_places": ["KITCHEN", "THE LIBRARY", "GRANDMA'S FARM"]},
+ "supporting_characters": {
+  "LITTLE PENGUIN": "ONE cute round baby penguin, black back and head, white tummy and white face patch, a small orange beak and small orange feet, big shiny black eyes, about as big as Jimmy's head.",
+  "LITTLE SEAL": "ONE cute round smooth light grey baby seal with big shiny black eyes, a tiny black nose, short white whiskers and two little front flippers, about as big as Jimmy's head.",
+  "SNOWY OWL": "ONE cute round fluffy snow-white baby owl with a few tiny grey speckles, huge sparkly golden-yellow eyes, a tiny black beak and small feathered feet, about as big as Jimmy's head."
+ },
+ "learning": {
+  "goal": "Name three winter animals and their sounds: penguin (squawk), seal (arf), owl (hoo).",
+  "target_words": ["penguin", "seal", "owl", "hoo"],
+  "shown_how": "one animal at a time on the snowy rock right beside Jimmy's face (penguin, then seal, then snowy owl), then all three in a neat row in the loop shot",
+  "song_repeats": "penguin 0:00, 0:03 (x2), 0:25; seal 0:09 (x2), 0:12, 0:25; owl 0:15 (x2), 0:22, 0:25; hoo 0:15 (x3), 0:18, 0:22 (x2)",
+  "interactive_moment": "0:18.0 'Who says hoo? Hmm?' – humming pause ~19.7-22.1 – answer 0:22.1",
+  "fact_check": "penguins squawk/bray and waddle; seals and sea lions bark 'arf'; owls hoot 'hoo'; snowy owl = white with golden-yellow eyes; exactly one of each animal per frame (checked f1–f5)",
+  "modeling": "Jimmy watches the animals calmly from his side of the low zoo fence, names each one, invites the child to say it, waddle like a penguin, clap like a seal and answer the question",
+  "toddler_fit": "simple animal names and sounds, cute round friendly animals, calm bright snowy scene, face big, nothing scary",
+  "fun_mechanics": ["surprise hook (penguin pops up)", "say it with me", "copy-me: waddle + clap like a seal", "interactive question + pause", "loop ending"]
+ },
+ "story_order": {"penguin": "shots 1-2, 5", "seal": "absent 1-2, appears 3, present 5", "owl": "absent 1-3, lands 4, present 5"},
+ "shots": [
+  {"role": "HOOK", "frame": "f1", "motion": "penguin hops and flaps on the rock, Jimmy gasps, bounces, wiggles hands, claps"},
+  {"role": "item 1 penguin + waddle", "frame": "f2", "motion": "Jimmy and the penguin sway side to side like waddling, arms out like flippers"},
+  {"role": "item 2 seal + clap", "frame": "f3", "motion": "seal claps its flippers and barks, Jimmy claps along and bounces"},
+  {"role": "item 3 owl", "frame": "f4", "motion": "owl flutters its wings and blinks, Jimmy points, says ooh, nods"},
+  {"role": "LOOP ENDING + question/answer/review", "frame": "f5 (edit of f1)", "motion": "the three animals bob in the row, Jimmy points along the row, claps, waves bye-bye"}
+ ],
+ "song": "lyria-3-clip-preview take 2 (take 1 judged with drum kit/guitar by 2 of 3 judge runs – rejected; take 2 clean in both judge runs by gemini-flash-latest); see song_prompt.txt",
+ "budget": "frames: f1 2K 8 cr, f2-f5 1K 0 cr; shots: 5 x C1 8 s 768P = 80 cr",
+ "title": "Wow! A Little Penguin! 🐧 Winter Animal Sounds with Baby Jimmy | Penguin, Seal, Owl | Crayon Babies",
+ "playlist": ["Crayon Babies Songs", "Learn with Crayon Babies"]
+}

@@ -1,0 +1,35 @@
+{
+ "idea": "Safety #4 – STAY CLOSE TO MOMMY at the supermarket (Wednesday slot 2; THE SUPERMARKET fruit aisle, Ava in HOME yellow dress with her little red, yellow and blue kids' cart, Mommy Lily in HOME outfit): hook 'Oh no! My apple! Roll, roll, roll!' – a red apple tumbles off the crate right beside Ava's face and rolls away, big gasp; she does NOT run after it: 'Stop, stop! Don't run away!' + copy-me 'Stop like me! Freeze! Freeze!' (stop hands); 'Hold my cart! Hold on tight!' (both hands on the cart handle); chorus 'Stay close to Mommy! Stay close!'; Mommy Lily kneels beside her with the apple: 'Mommy's here! My apple, too!'; question to the viewer 'Where do we stay? Hmm?' (2 s humming pause) – 'Close to Mommy! Yay!'; lesson 'Stop, hold on, stay close!'. Loop: the hook framing again, the apple safe in her little cart, bye-bye wave.",
+ "lesson": "In a busy shop, don't run after things: stop, hold on to your cart, and stay close to Mommy – a grown-up gets it for you.",
+ "calendar": "Wednesday slot 2 – Safety (after hot stove 4 Nov, stop-look-hold-hands 11 Nov, seatbelt 25 Nov); 'staying close in the mall/shop' from the idea bank",
+ "place": "THE SUPERMARKET",
+ "star": "Ava",
+ "characters": {"Ava": "HOME outfit (soft yellow dress with ruffle sleeves and a small pink flower, pink baby shoes with bows)", "Mommy Lily": "HOME outfit (loose soft coral oversized t-shirt, light blue wide-leg loose jeans, white sneakers, small gold hoop earrings) – shot 4 only"},
+ "variety": {"place": "THE SUPERMARKET", "star": "Ava", "outfit": "HOME (yellow dress)", "extra": "Mommy Lily", "last_places": ["THE ZOO", "KITCHEN", "KITCHEN"]},
+ "supporting_objects": {
+  "THE RED APPLE": "ONE shiny round plain RED apple with a small brown stem and one green leaf, about as big as Ava's fist.",
+  "AVA'S LITTLE CART": "ONE small red, yellow and blue kids' shopping cart (blue basket, red frame, blue wheels, yellow handle bar)."
+ },
+ "learning": {
+  "goal": "In a shop, stop (don't run after things), hold on to the cart and stay close to Mommy.",
+  "target_words": ["stop", "stay close", "Mommy", "hold on"],
+  "shown_how": "the apple rolls away and Ava stops with clear stop hands instead of running; she holds her cart handle with both hands; Mommy Lily kneels beside her and brings the apple back; loop: the apple safe in her cart",
+  "song_repeats": "stop 0:03 (x2), 0:06, 0:25; stay close 0:12 (x2), 0:22 (close), 0:25; Mommy 0:12, 0:15, 0:22; hold 0:09 (x2), 0:25",
+  "interactive_moment": "0:18.5 'Where do we stay? Hmm?' – humming pause ~20.3-22.0 – answer 0:22.1 'Close to Mommy! Yay!'",
+  "fact_check": "standard toddler safety advice: stay with your grown-up in shops, don't run off after things, a grown-up picks it up; exactly ONE apple out of the crate per frame",
+  "modeling": "Ava models the right choice at once (stops, holds on, waits for Mommy); Mommy fetches the apple – nobody runs, nobody is lost or scared",
+  "toddler_fit": "simple words, warm and reassuring, bright supermarket, faces big, nothing scary (no 'lost' moment)",
+  "fun_mechanics": ["surprise hook (apple tumbles and rolls)", "copy-me: stop hands + freeze", "say it with me: stay close", "interactive question + pause", "loop ending"]
+ },
+ "story_order": {"falling apple": "shot 1 falls and rolls away; absent shots 2-3; back in Mommy's hand shot 4; in Ava's cart shot 5", "Mommy": "only shot 4"},
+ "shots": [
+  {"role": "HOOK", "frame": "f1", "lyrics": "0:00-0:03"},
+  {"role": "step 1 STOP + freeze", "frame": "f2 (edit of f1)", "lyrics": "0:03-0:09"},
+  {"role": "step 2 hold my cart + chorus", "frame": "f3 (fresh frame, f1 as anchor; 2 edits of f1 had a floating handle)", "lyrics": "0:09-0:15"},
+  {"role": "step 3 Mommy's here", "frame": "f4 (edit of f1 + Lily sheet)", "lyrics": "0:15-0:18, 0:22-0:25"},
+  {"role": "LOOP ENDING + question/answer/lesson/bye", "frame": "f5 (edit of f1)", "lyrics": "0:18-0:30"}
+ ],
+ "song": "lyria-3-clip-preview take 1, 30.2 s, gemini-flash-latest judge clean twice (no instruments, no drum kit), transcript matches the lyrics, pause 20.3-22.0",
+ "title": "Oh No! My Apple Rolled Away! 🍎 Stay Close to Mommy with Baby Ava | Safety for Kids | Crayon Babies",
+ "playlist": ["Crayon Babies Songs", "Good Habits for Kids"]
+}

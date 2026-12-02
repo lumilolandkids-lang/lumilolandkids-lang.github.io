@@ -1,0 +1,64 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "singer": "adult",
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Oh no, my apple! Roll, roll, roll!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.9,
+      "text": "Stop, stop, don't run away."
+    },
+    {
+      "start": 6.0,
+      "end": 8.9,
+      "text": "Stop like me. Freeze! Freeze!"
+    },
+    {
+      "start": 9.1,
+      "end": 12.0,
+      "text": "Hold my cart, hold on tight."
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "text": "Stay close to Mommy, stay close."
+    },
+    {
+      "start": 15.3,
+      "end": 18.2,
+      "text": "Mommy's here, my apple, too."
+    },
+    {
+      "start": 18.5,
+      "end": 20.1,
+      "text": "Where do we stay?"
+    },
+    {
+      "start": 20.3,
+      "end": 22.0,
+      "text": "Hm mm hm mm hm"
+    },
+    {
+      "start": 22.1,
+      "end": 24.5,
+      "text": "Close to Mommy! Yay!"
+    },
+    {
+      "start": 25.0,
+      "end": 28.1,
+      "text": "Stop, hold on, stay close."
+    },
+    {
+      "start": 28.5,
+      "end": 30.0,
+      "text": "Bye-bye, friends!"
+    }
+  ],
+  "wordless_pause_after_question": "00:20-00:22"
+}

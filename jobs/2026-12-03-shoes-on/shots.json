@@ -1,0 +1,15 @@
+{
+ "shot1_unused_drift": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/video/09294566-f3ed-49ad-bf76-83a3a326889f.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/video/5c93a682-2ea3-43b9-bb0b-396846390b86.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/video/cf55159e-cda5-4fb1-b811-a7e686e1c7b8.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/video/ebb8778c-9ddc-461c-a600-039c8de18c7b.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/video/fd8d5d4e-fd3c-4177-b332-3768d8746c12.mp4",
+ "frames": {
+  "f1": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/image/3a7c78a1-3c3c-4491-a92d-e5cf2117fbea.png",
+  "f2": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/image/6605fefc-0f99-4cfb-945d-8175dc2ce240.png",
+  "f3": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/image/a1d95eb1-39b4-4691-a8da-e3f6b588498a.png",
+  "f4": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/image/2f0c8075-9376-4012-b7bf-ad73bb839b7f.png",
+  "f5": "https://r2.vibevideo.app/viewmax/creations/2026-12-03/image/bbad9e06-fa14-48c2-a3ae-873f6614e2da.png"
+ },
+ "note": "shot4 = the hook (frames-to-video f1->f2, replaced the drifted image-to-video shot1); shot2 f2->f3, shot3 f3->f4, shot5 f4->f5, all frames-to-video 7 s"
+}

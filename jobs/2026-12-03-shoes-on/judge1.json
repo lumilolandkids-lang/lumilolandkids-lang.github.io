@@ -1,0 +1,64 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "singer": "adult",
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Wow, my pink shoes! Hop, hop, hop!"
+    },
+    {
+      "start": 2.5,
+      "end": 5.4,
+      "text": "Shoes on, shoes on, I can do it!"
+    },
+    {
+      "start": 5.4,
+      "end": 9.0,
+      "text": "First sit down. Sit, sit, sit."
+    },
+    {
+      "start": 9.0,
+      "end": 12.2,
+      "text": "Foot in my shoe. Push, push, push!"
+    },
+    {
+      "start": 12.2,
+      "end": 15.2,
+      "text": "Now the other one. Push, push, push!"
+    },
+    {
+      "start": 15.2,
+      "end": 18.0,
+      "text": "Shoes on, shoes on, hooray for me!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "What's on my feet?"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Hmm, hmm, hmm, hmm."
+    },
+    {
+      "start": 22.0,
+      "end": 23.8,
+      "text": "My shoes, yay!"
+    },
+    {
+      "start": 23.8,
+      "end": 28.1,
+      "text": "Tap, tap with me. Sit down, push. I did it myself!"
+    },
+    {
+      "start": 28.1,
+      "end": 30.0,
+      "text": "Bye-bye, friends!"
+    }
+  ],
+  "wordless_pause_after_question": "00:20-00:22"
+}

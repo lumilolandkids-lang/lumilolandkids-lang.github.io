@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! My pink shoes! Hop, hop, hop!
+[3.0:6.0] Shoes on, shoes on! I can do it!
+[6.0:9.0] First, sit down! Sit, sit, sit!
+[9.0:12.0] Foot in my shoe! Push, push, push!
+[12.0:15.0] Now the other one! Push, push, push!
+[15.0:18.0] Shoes on, shoes on! Hooray for me!
+[18.0:20.0] What's on my feet? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] My shoes! Yay! Tap, tap with me!
+[25.0:28.0] Sit down, push! I did it myself!
+[28.0:30.0] Bye bye, friends!

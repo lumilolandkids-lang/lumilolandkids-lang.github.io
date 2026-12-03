@@ -1,0 +1,80 @@
+{
+ "idea": "Routines & independence #5 – SHOES ON, I can do it myself (Thursday slot 2; AVA'S ROOM, Ava in HOME yellow dress, sitting barefoot on the fluffy flower-shaped rug): hook 'Wow! My pink shoes! Hop, hop, hop!' – by magic her two pink baby shoes hop in the air right beside Baby Ava's face, big delighted gasp; chorus 'Shoes on, shoes on! I can do it!'; the steps in order – 'First, sit down! Sit, sit, sit!', 'Foot in my shoe! Push, push, push!' (first shoe), 'Now the other one! Push, push, push!' (second shoe); 'Shoes on, shoes on! Hooray for me!'; she asks the viewer 'What's on my feet? Hmm?' (2 s humming pause) – 'My shoes! Yay! Tap, tap with me!' (copy-me foot taps); lesson 'Sit down, push! I did it myself!'. Loop: the hook framing again, both shoes now on her feet, bye-bye wave.",
+ "lesson": "I can put on my shoes by myself: sit down first, slide my foot in and push, then the other shoe.",
+ "calendar": "Thursday slot 2 – Routines & independence #5 (after tidy up 5 Nov, winter dressing 12 Nov, bedtime 19 Nov, set the table 26 Nov)",
+ "place": "AVA'S ROOM",
+ "star": "Ava",
+ "characters": {
+  "Ava": "HOME outfit (soft yellow dress with ruffle sleeves and a small pink flower; her pink baby shoes with bows are the learning item – barefoot at the start)"
+ },
+ "variety": {
+  "place": "AVA'S ROOM",
+  "star": "Ava",
+  "outfit": "HOME (yellow dress), barefoot -> pink shoes",
+  "last_places": [
+   "LIVING ROOM",
+   "THE SUPERMARKET",
+   "THE ZOO"
+  ]
+ },
+ "supporting_objects": {
+  "AVA'S PINK SHOES": "exactly ONE PAIR (TWO shoes) of soft plain PINK baby shoes, each with one small pink bow on the toe, round and chunky, toddler size."
+ },
+ "learning": {
+  "goal": "Put on your own shoes in order: sit down, foot in, push – then the other shoe.",
+  "target_words": [
+   "shoes",
+   "sit down",
+   "foot in",
+   "push"
+  ],
+  "shown_how": "Ava sits on the rug barefoot; f2 holds shoe 1 at her foot (other foot bare); f3 shoe 1 on, shoe 2 going on; f4/f5 both shoes on",
+  "song_repeats": "shoes 0:00, 0:03 (x2), 0:15 (x2), 0:22; push 0:09 (x3), 0:12 (x3), 0:25; sit 0:06 (x4), 0:25",
+  "interactive_moment": "0:18 'What's on my feet? Hmm?' – humming pause 20.0-22.0 – answer 0:22 'My shoes! Yay!'",
+  "fact_check": "exactly TWO shoes in every frame; story order bare -> one shoe -> two shoes; standard toddler advice: sit down to put shoes on",
+  "modeling": "Ava does it herself calmly in the right order and is proud – no wrong choice shown",
+  "toddler_fit": "simple words, calm and bright, one baby, face big, nothing scary",
+  "fun_mechanics": [
+   "surprise hook (magic hopping shoes)",
+   "say it with me: shoes on / push, push, push",
+   "interactive question + pause",
+   "copy-me: tap your feet",
+   "loop ending"
+  ]
+ },
+ "story_order": {
+  "shoes in the air": "shot 1 only",
+  "shoe 1 on foot": "from shot 2 (goes on during it)",
+  "shoe 2 on foot": "from shot 3 (goes on during it)",
+  "both on": "shots 3 end, 5"
+ },
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1",
+   "mode": "image-to-video 10s",
+   "lyrics": "0:00-0:06"
+  },
+  {
+   "role": "step 1-2 sit down, shoe 1 on",
+   "frame": "f2 -> f3 (frames-to-video 7s)",
+   "lyrics": "0:06-0:12"
+  },
+  {
+   "role": "step 3 shoe 2 on + chorus clap",
+   "frame": "f3 -> f4 (frames-to-video 7s)",
+   "lyrics": "0:12-0:18"
+  },
+  {
+   "role": "question/answer/tap + LOOP ENDING wave",
+   "frame": "f4 -> f5 (frames-to-video 7s)",
+   "lyrics": "0:18-0:30"
+  }
+ ],
+ "song": "lyria-3-clip-preview take 1, 30.3 s, gemini-flash-latest judge clean twice, transcript matches, pause 20-22",
+ "title": "Wow! My Pink Shoes Can Hop! 👟 Shoes On with Baby Ava | I Can Do It Myself | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Good Habits for Kids"
+ ]
+}

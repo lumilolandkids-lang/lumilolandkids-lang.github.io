@@ -1,0 +1,78 @@
+{
+ "idea": "Letters & first words #5 – Letter E (LIVING ROOM, Jimmy in HOME onesie on the big round rainbow rug in front of the mint-green sofa, beside the round light-wood coffee table): hook 'Wow! Look! A big letter E!' – a big chunky purple foam letter E jumps up from behind the coffee table right beside Baby Jimmy's face and he gasps; chorus 'E, E, E! Eh, eh, eh!'; 'E is for egg! Wobble, wobble, wobble!' (a big white toy egg) + copy-me 'Wobble like an egg! Wobble with me!'; 'E is for elephant! Big and gray!' (a soft gray elephant plush) + copy-me 'Swing your trunk! Swing with me!'; E, egg and elephant in a neat row on the coffee table – Jimmy points at the E and asks the viewer 'Egg and elephant... what letter? Hmm?' (humming pause) – 'E! E! Yay!'; review 'E says eh, eh, eh!'. Loop: the hook framing again, E, egg and elephant in a row, bye-bye wave.",
+ "lesson": "The letter E: its name, its short sound 'eh' and two E words – egg and elephant.",
+ "calendar": "Thursday 3 Dec 2026, New York 04:41 = slot 1 = Letters & first words. Series: A, B, C, D (26 Nov, reviewed 29 Nov) -> E.",
+ "place": "LIVING ROOM (reference living-room.jpg): on the round rainbow rug in front of the mint-green sofa beside the round light-wood coffee table; bookshelf and photos out of frame",
+ "star": "Jimmy",
+ "variety": {
+  "place": "LIVING ROOM",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie with yellow star) – matches the sheet",
+  "last_places": [
+   "THE SUPERMARKET",
+   "THE ZOO",
+   "KITCHEN"
+  ]
+ },
+ "characters": [
+  "BABY JIMMY: a cute chubby 1-year-old baby boy with fluffy curly ginger hair, big blue eyes, light freckles, rosy cheeks. wearing a light blue short-sleeve onesie with a small yellow star, barefoot."
+ ],
+ "supporting_objects": "BIG LETTER E (chunky bright purple soft foam capital E), WHITE EGG (big smooth plain white toy egg), GRAY ELEPHANT (soft gray elephant plush with pink-inside floppy ears) – one each.",
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1 (ViewMax nano-banana-2, 8 cr) – E jumps up beside his face, wow gasp; no egg, no elephant"
+  },
+  {
+   "role": "ITEM 1 EGG",
+   "frame": "f2 (Gemini API nano banana, 0 cr) – E on the table, Jimmy holds the egg beside his cheek; no elephant"
+  },
+  {
+   "role": "ITEM 2 ELEPHANT",
+   "frame": "f3 – E + egg on the table, Jimmy holds the elephant beside his cheek. First C1 clip (shot6) zoomed into the elephant after 1.5 s -> redo as frames-to-video f3->f3 (shot3), framing held; shot6 used once as a 1.4 s elephant cutaway on 'Swing your trunk'"
+  },
+  {
+   "role": "REVIEW + QUESTION",
+   "frame": "f4 – E, egg, elephant in a row on the table; Jimmy points at the E"
+  },
+  {
+   "role": "LOOP ENDING",
+   "frame": "f5 – edit of f1: same framing, E, egg, elephant in a row, bye-bye wave"
+  }
+ ],
+ "story_order": {
+  "letter E": "from shot 1",
+  "egg": "absent shot 1, from shot 2",
+  "elephant": "absent shots 1-2, from shot 3",
+  "row of three": "shots 4-5"
+ },
+ "learning": {
+  "goal": "Recognise the letter E, say its short sound 'eh' and two E words: egg and elephant.",
+  "target_words": [
+   "E",
+   "eh",
+   "egg",
+   "elephant"
+  ],
+  "shown_how": "One big purple 3D foam letter E (correct orientation, checked at full size) in every shot; the egg, then the elephant, then all three in one row; no other letters anywhere.",
+  "song_repeats": "E: 0:00, 0:02 x3, 0:06, 0:12, 0:21 x2-3, 0:24; eh: 0:04 x3, 0:24 x3; egg 0:06, 0:09, 0:18; elephant 0:12, 0:18",
+  "interactive_moment": "0:17.5-0:20.1 'Egg and elephant... what letter?' + 0:20.1-0:21.6 wordless humming pause (transcription) -> 0:21.6 'E! E! Yay!' + cheer + confetti",
+  "copy_me": "'Wobble like an egg! Wobble with me!' (0:09) and 'Swing your trunk! Swing with me!' (0:15)",
+  "fact_check": "Egg and elephant both start with the short E sound /ɛ/ 'eh'; the letter E is upright and not mirrored in all frames and clips; f1 only E, f2 E + egg, f3 E + egg + elephant, f4/f5 exactly E, egg, elephant.",
+  "modeling": "Positive: Jimmy plays gently with his toys and lines them up neatly; nothing wrong to correct.",
+  "toddler_fit": "Simple words, one baby, his own cozy living room, soft toys, nothing scary."
+ },
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 2, 29.4 s, gemini-flash-latest judge clean twice (no pitched instruments, no drum kit); take 1 rejected (synth, bells, bass, drum kit); take 3 also clean but merged the answer line",
+  "lyrics_file": "song_prompt.txt"
+ },
+ "frames_note": "f1 ViewMax nano-banana-2 2K (8 credits); f2-f5 Gemini API gemini-3.1-flash-image-preview 2K (0 ViewMax credits) with jimmy.png + living-room.jpg + f1; face side-by-side with jimmy.png OK; E orientation checked. C1 input = 1080x1920 crops fNc.jpg (raw GitHub URLs).",
+ "credits": "f1 8 + C1 8 s x 6 (5 shots + 1 redo) 96 = 104",
+ "sfx_new": [],
+ "title": "Wow! A Big Letter E! 🥚 E Is for Egg & Elephant | Learn ABC with Baby Jimmy | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! Look! A big letter E!
+[3.0:6.0] E, E, E! Eh, eh, eh!
+[6.0:9.0] E is for egg! Wobble, wobble, wobble!
+[9.0:12.0] Wobble like an egg! Wobble with me!
+[12.0:15.0] E is for elephant! Big and gray!
+[15.0:18.0] Swing your trunk! Swing with me!
+[18.0:20.0] Egg and elephant... what letter? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:24.0] E! E! E! Yay!
+[24.0:27.0] E says eh, eh, eh!
+[27.0:30.0] Bye bye, friends!

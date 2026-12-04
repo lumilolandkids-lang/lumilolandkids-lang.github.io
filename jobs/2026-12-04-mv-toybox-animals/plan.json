@@ -1,0 +1,65 @@
+{
+ "idea": "Animal sounds (Friday school readiness, long 2:42 learning song) in JIMMY'S ROOM (Jimmy in HOME onesie): his blue toy box with yellow stars pops open and a little yellow DUCK pops out right beside his face ('Pop! Wow! A little duck!'); chorus 'Knock, knock! Who's in my box? Quack and baa and oink and moo! … Baby animals, peekaboo!'; one baby animal per verse pops out of the toy box – DUCK quack (flap your wings), LAMB baa (bounce), PIG oink (wiggle), COW moo (nod your head); clap break; review – the four animals in a neat row: 'Duck, lamb, pig and cow! Four baby animals! Who says moo? Hmm?' (2 s pause) – 'The cow! Moo, moo! Yay!'; final chorus; loop: the hook framing with the duck in the box, 'Bye bye, friends! Bye bye, animals!'.",
+ "star": "Jimmy",
+ "place": "JIMMY'S ROOM",
+ "outfit": "HOME",
+ "variety": {
+  "place": "JIMMY'S ROOM",
+  "star": "Jimmy",
+  "last_places": [
+   "LIVING ROOM",
+   "AVA'S ROOM",
+   "BACKYARD",
+   "THE LIBRARY",
+   "THE SUPERMARKET",
+   "THE ZOO"
+  ]
+ },
+ "learning": {
+  "goal": "Match four animals to their sounds: duck – quack, lamb – baa, pig – oink, cow – moo.",
+  "target_words": [
+   "duck",
+   "lamb",
+   "pig",
+   "cow",
+   "quack",
+   "baa",
+   "oink",
+   "moo"
+  ],
+  "shown_how": "Each animal pops out of the toy box beside Jimmy's face in its own verse (one at a time, in song order); review frame shows all four in a neat row duck, lamb, pig, cow.",
+  "song_repeats": "Every sound sung 3x in its verse + in each of the 3 choruses + clap break + review.",
+  "interactive_moment": "~116 s 'Who says moo? Hmm?' – pause 118–123 s – answer 123 s 'The cow! Moo, moo!'",
+  "fact_check": "duck=quack, lamb (sheep)=baa, pig=oink, cow=moo; 4 animals counted in review frames f8/f9.",
+  "modeling": "Copy-me actions: flap wings, bounce, wiggle, nod; gentle, kind greeting 'Hello, duck!'",
+  "toddler_fit": "simple words, one animal at a time, calm bedroom, faces big, nothing scary"
+ },
+ "story_order": {
+  "duck": "from shot 1 (hook)",
+  "lamb": "from lamb verse (s4) only",
+  "pig": "from pig verse (s5) only",
+  "cow": "from cow verse (s6) only",
+  "row of four": "review/answer only (s7,s8)",
+  "chorus shots s2/s3": "no animals, box closed"
+ },
+ "song": {
+  "file": "song.mp3",
+  "length_s": 162.1,
+  "recipe": "5 lyria-3-clip-preview parts (A2,B1,C1,D1,E2), each judged clean twice by gemini-flash-latest; assembled A2[0-22.4] B1 A2[4.4-22.4] C1 D1 A2[4.4-22.4] E2[15.3-28.71]"
+ },
+ "shots": {
+  "s1": "f1 hook duck pops out + flap (8s)",
+  "s2": "f2 knock on closed box (7s, chorus)",
+  "s3": "f2 dance arms up (7s, chorus)",
+  "s4": "f5 lamb (9s)",
+  "s5": "f6 pig (9s)",
+  "s6": "f7 cow (9s)",
+  "s7": "f8 review row curious (7s)",
+  "s8": "f9 answer cheer (7s)",
+  "s9": "f10 loop wave bye (6s)"
+ },
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

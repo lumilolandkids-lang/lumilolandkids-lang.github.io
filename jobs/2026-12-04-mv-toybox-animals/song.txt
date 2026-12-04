@@ -1,0 +1,13 @@
+Song: "Who's in My Toy Box? (Baby Animal Sounds Song)" - 2:42, ONE little boy voice, a cappella (voices, humming, claps, hand drum).
+Built from five Lyria lyria-3-clip-preview parts (song_parts/P_*.txt prompts) - the 27 Nov recipe. Takes A1, A3, E1 were judged by
+gemini-flash-latest to contain synth/bass -> discarded. Used takes A2, B1, C1, D1, E2 were each judged clean twice (judge.py).
+The assembled song.mp3 was judged clean in 3 of 4 runs (one run said "synth"; every part clean twice) - song_check.json.
+Assembly (each part loudnorm -14 LUFS, 30 ms fade-in / 80 ms fade-out, final 1.2 s fade, limiter), cut points at quiet gaps (RMS minima):
+  0.00  A2  0.00-22.40  hook "Pop! Wow! A little duck!" (0-4.4) + chorus 1 (4.4-22.4)
+ 22.40  B1  0.00-30.10  duck verse (22.4-37.7) + lamb verse (37.7-52.5)
+ 52.50  A2  4.40-22.40  chorus 2 (52.5-70.5)
+ 70.50  C1  0.00-30.12  pig verse (70.5-85.5) + cow verse (85.5-100.6)
+100.62  D1  0.00-30.05  clap break (100.6-113.6), review "Duck, lamb, pig and cow! Four baby animals! Who says moo? Hmm?" (113.6-118),
+                        pause ~118-123, answer "The cow! Moo, moo! Yay! You did it! Yay!" (123.1-130.7)
+130.67  A2  4.40-22.40  final chorus (130.7-148.7)
+148.67  E2 15.30-28.71  outro "Bye bye, friends! Bye bye, animals! Quack, quack! Bye bye!"

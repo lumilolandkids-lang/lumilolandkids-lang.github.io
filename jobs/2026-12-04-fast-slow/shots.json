@@ -1,0 +1,15 @@
+{
+ "shot1": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/9639548d-7498-4d67-91d8-82c95b1aab4d.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/a2064048-e0bb-4ba7-b53c-e9703f722fd5.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/351463f3-4471-4456-9fdd-aac4713d82e6.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/d29ae6cc-c8a0-40cc-be62-4d4bdc5f0757.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/b85dae37-97ef-42cd-9255-2a9529d30364.mp4",
+ "frames": {
+  "f1": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/95fa8527-6892-4a29-a7ab-ba4e2077b30f.png",
+  "f2": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/595ae998-2e29-4ee4-92d1-341f944edbda.png",
+  "f3": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/3c174189-0056-4624-8003-5ee15b3a3877.png",
+  "f4": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/c285ef0e-8f30-4d93-aac0-581de16908c9.png",
+  "f5": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/3c398ed9-51a2-498a-a711-05ee1bf9de5d.png"
+ },
+ "note": "shot1 = frames-to-video f1->f2 7 s; shots 2-5 image-to-video 8 s from f2..f5 (768P, 9:16)"
+}

@@ -1,0 +1,83 @@
+{
+ "idea": "Body parts & opposites – FAST and SLOW (Friday slot 1; JIMMY'S ROOM, Jimmy in HOME onesie sitting on the round blue rug with the big yellow star beside his blue toy box with yellow stars): hook 'Zoom, zoom! Wow! A little red car!' – a little red toy car zooms along the top of the toy box and skids to a stop right beside Baby Jimmy's face, big gasp; chorus 'Fast and slow! Fast and slow!'; 'Fast, fast, fast! My car goes fast!' (he zooms the car back and forth); 'Slow... slow... slow... My turtle goes slow.' (a little green toy turtle walks slowly along the toy box); copy-me 'Clap fast with me! Clap, clap, clap, clap!' then 'Now clap slow... clap... clap...'; he asks the viewer 'Who is fast? Hmm?' (2 s humming pause) – 'The red car! Zoom, zoom! Yay!'; lesson chorus 'Fast and slow!'. Loop: the hook framing again, the red car and the green turtle side by side on the toy box, bye-bye wave.",
+ "lesson": "Fast and slow are opposites: the car goes fast, the turtle goes slow – and I can clap fast and clap slow.",
+ "calendar": "Friday slot 1 – Body parts & opposites (after big/small 13 Nov, up/down 20 Nov, open/close 27 Nov)",
+ "place": "JIMMY'S ROOM",
+ "star": "Jimmy",
+ "characters": {
+  "Jimmy": "HOME outfit (light blue short-sleeve onesie with a small yellow star, barefoot) – matches the sheet"
+ },
+ "variety": {
+  "place": "JIMMY'S ROOM",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie)",
+  "last_places": [
+   "AVA'S ROOM",
+   "LIVING ROOM",
+   "THE LIBRARY"
+  ]
+ },
+ "supporting_objects": {
+  "LITTLE RED CAR": "ONE small shiny bright RED toy car, round and chunky in cartoon style, with four round black wheels and a little clear windshield, no numbers, no letters, no writing, no face, about the size of Jimmy's two hands together.",
+  "LITTLE GREEN TURTLE": "ONE cute little GREEN toy turtle with a round darker green shell, a happy smiling face with big shiny black eyes, a little head and four short stubby legs, about the same size as the red car."
+ },
+ "learning": {
+  "goal": "Fast and slow: a car goes fast, a turtle goes slow; clap fast, clap slow.",
+  "target_words": [
+   "fast",
+   "slow",
+   "car",
+   "turtle"
+  ],
+  "shown_how": "the red car zooms along the toy box (fast), the green turtle takes slow steps on the same toy box (slow), Jimmy claps fast then slow, both toys side by side for the question",
+  "song_repeats": "fast 0:03 (x2), 0:06 (x3), 0:13, 0:19, 0:26 (x2); slow 0:03 (x2), 0:09 (x4), 0:16, 0:26 (x2)",
+  "interactive_moment": "0:19 'Who is fast? Hmm?' – humming pause 21.6-23.3 – answer 0:23 'The red car! Zoom, zoom! Yay!'",
+  "fact_check": "exactly ONE car and ONE turtle; a car is fast and a turtle is slow (true, toddler-level); no letters/numbers in frame",
+  "modeling": "Jimmy plays gently, claps along – no wrong choice shown",
+  "toddler_fit": "simple words, contrast heard in the song (quick vs stretched lines) and seen in the picture, one baby, face big, nothing scary",
+  "fun_mechanics": [
+   "surprise hook (car skids in)",
+   "say it with me: fast and slow chorus",
+   "copy-me: clap fast / clap slow",
+   "interactive question + pause",
+   "loop ending"
+  ]
+ },
+ "story_order": {
+  "red car": "shots 1-5",
+  "green turtle": "absent in shots 1-2, walks in shot 3, present 4-5"
+ },
+ "shots": [
+  {
+   "role": "HOOK + fast",
+   "frame": "f1 -> f2 (frames-to-video 7s)",
+   "lyrics": "0:00-0:09"
+  },
+  {
+   "role": "FAST – zoom the car",
+   "frame": "f2 (image-to-video 8s)",
+   "lyrics": "0:06-0:09, 0:23-0:26"
+  },
+  {
+   "role": "SLOW – turtle walks",
+   "frame": "f3 (image-to-video 8s)",
+   "lyrics": "0:09-0:13"
+  },
+  {
+   "role": "clap fast / slow + question",
+   "frame": "f4 (image-to-video 8s)",
+   "lyrics": "0:13-0:23"
+  },
+  {
+   "role": "LOOP ENDING wave",
+   "frame": "f5 (image-to-video 8s)",
+   "lyrics": "0:26-0:30"
+  }
+ ],
+ "song": "lyria-3-clip-preview take 1, 30.25 s, gemini-flash-latest judge clean twice, transcript matches, pause 21.6-23.3",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ],
+ "title": "Zoom, Zoom! A Little Red Car! 🚗 Fast and Slow with Baby Jimmy | Learn Opposites | Crayon Babies"
+}

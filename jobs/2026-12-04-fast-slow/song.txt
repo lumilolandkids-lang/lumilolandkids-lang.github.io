@@ -1,0 +1,11 @@
+[0.0:3.0] Zoom, zoom! Wow! A little red car!
+[3.0:6.0] Fast and slow! Fast and slow!
+[6.0:9.0] Fast, fast, fast! My car goes fast!
+[9.0:13.0] Slow... slow... slow... My turtle goes slow.
+[13.0:16.0] Clap fast with me! Clap, clap, clap, clap!
+[16.0:19.0] Now clap slow... clap... clap...
+[19.0:21.0] Who is fast? Hmm?
+[21.0:23.0] Hmm-hmm, hmm-hmm...
+[23.0:26.0] The red car! Zoom, zoom! Yay!
+[26.0:28.0] Fast and slow! Fast and slow!
+[28.0:30.0] Bye bye, friends!

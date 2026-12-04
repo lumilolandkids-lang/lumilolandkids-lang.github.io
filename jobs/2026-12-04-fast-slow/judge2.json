@@ -1,0 +1,68 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "singer": "adult",
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Zoom zoom, wow, a little red car!"
+    },
+    {
+      "start": 2.92,
+      "end": 4.4,
+      "text": "Fast and slow."
+    },
+    {
+      "start": 4.54,
+      "end": 6.13,
+      "text": "Fast and slow."
+    },
+    {
+      "start": 6.13,
+      "end": 9.42,
+      "text": "Fast, fast, fast, my car goes fast."
+    },
+    {
+      "start": 9.42,
+      "end": 12.8,
+      "text": "Slow, slow, slow, my turtle goes slow."
+    },
+    {
+      "start": 13.12,
+      "end": 16.27,
+      "text": "Clap fast with me, clap, clap, clap, clap."
+    },
+    {
+      "start": 16.32,
+      "end": 19.5,
+      "text": "Now clap slow, clap, clap."
+    },
+    {
+      "start": 19.85,
+      "end": 21.6,
+      "text": "Who is fast? Hmm."
+    },
+    {
+      "start": 21.6,
+      "end": 23.32,
+      "text": "(humming)"
+    },
+    {
+      "start": 23.32,
+      "end": 26.04,
+      "text": "The red car! Zoom zoom, yay!"
+    },
+    {
+      "start": 26.04,
+      "end": 28.52,
+      "text": "Fast and slow, fast and slow."
+    },
+    {
+      "start": 28.52,
+      "end": 30.12,
+      "text": "Bye-bye friends!"
+    }
+  ]
+}

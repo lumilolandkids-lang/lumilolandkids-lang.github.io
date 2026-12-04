@@ -1,0 +1,15 @@
+{
+ "shot1": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/e13c7be3-3033-4328-858b-4c30517f87c7.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/c8e75f95-7a06-40d3-8078-65bcf8d32fac.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/8dfcc441-eefc-43ed-bdcb-3aaf5d83d243.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/d8b3a04a-713f-4b2a-aaaa-e8b4821fc703.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/video/9ddfbee8-47e9-4f83-b032-62d771c9df8b.mp4",
+ "frames": {
+  "f1": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/c2ce62a6-38a6-447f-9bd6-a99102cd593b.png",
+  "f2": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/263f69b5-234a-4f5a-80d5-ff56e17c2ba4.png",
+  "f3": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/d26c2e56-06e8-494b-b927-4a51651e201e.png",
+  "f4": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/d0e36283-5ff5-4955-8560-f03787afc0e7.png",
+  "f5": "https://r2.vibevideo.app/viewmax/creations/2026-12-04/image/a5afbfe9-0f1e-4c5a-ad3c-1b1a7cf3a82c.png"
+ },
+ "note": "all shots C1 image-to-video 8 s 768P 9:16 (16 cr each); f1 = edit of a first try (removed wall photo, dotted dress); f2-f5 edits of f1; final audio passed through alimiter 0.85 after montage build"
+}

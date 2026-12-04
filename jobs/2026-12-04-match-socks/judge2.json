@@ -1,0 +1,51 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Oops!"
+    },
+    {
+      "t": 1.0,
+      "text": "A sock on my head!"
+    },
+    {
+      "t": 2.8,
+      "text": "Match, match, I help my daddy"
+    },
+    {
+      "t": 6.1,
+      "text": "Red and red, a pair of socks"
+    },
+    {
+      "t": 9.1,
+      "text": "Blue and blue, a pair of socks"
+    },
+    {
+      "t": 12.1,
+      "text": "Yellow and yellow, a pair"
+    },
+    {
+      "t": 15.0,
+      "text": "Wiggle your feet with me, wiggle, wiggle"
+    },
+    {
+      "t": 18.0,
+      "text": "Same and same, a pair"
+    },
+    {
+      "t": 20.3,
+      "text": "Red goes with... Huh?"
+    },
+    {
+      "t": 24.1,
+      "text": "Red! A pair!"
+    },
+    {
+      "t": 26.2,
+      "text": "Yay! I help my daddy. Bye-bye, friends!"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "idea": "Family & friends – HELP DADDY MATCH THE SOCKS (Friday slot 2; LIVING ROOM, Ava in HOME yellow dress sitting on the big round rainbow rug at the round light-wood coffee table, Daddy Tom in HOME outfit sitting cross-legged beside her): hook 'Oops! A sock on my head!' – a red sock has landed on Baby Ava's curls, she giggles, Daddy laughs, a mixed-up pile of socks on the table; chorus 'Match, match! I help my Daddy!'; the pairs in order – 'Red and red! A pair of socks!', 'Blue and blue! A pair of socks!', 'Yellow and yellow! A pair!' (she holds each pair up beside her face, the matched pairs line up on the table); copy-me 'Wiggle your feet with me! Wiggle, wiggle!'; 'Same and same! A pair!'; she asks the viewer 'Red goes with...? Hmm?' (2 s humming pause) – 'Red! A pair! Yay!'; lesson 'I help my Daddy!'. Loop: the hook framing again, the three pairs in a neat row on the table, bye-bye wave.",
+ "lesson": "Two socks that are the same color make a pair – and I can help my family (Daddy) at home.",
+ "calendar": "Friday slot 2 – Family & friends (after Daddy's birthday 20 Nov); Daddy Tom = the one allowed grown-up",
+ "place": "LIVING ROOM",
+ "star": "Ava",
+ "characters": {
+  "Ava": "HOME outfit (soft yellow dress)",
+  "Daddy Tom": "HOME outfit (light green crew-neck sweater, dark blue jeans)"
+ },
+ "variety": {
+  "place": "LIVING ROOM",
+  "star": "Ava",
+  "outfit": "HOME (yellow dress); Daddy HOME",
+  "last_places": [
+   "JIMMY'S ROOM",
+   "JIMMY'S ROOM",
+   "BACKYARD"
+  ]
+ },
+ "supporting_objects": {
+  "THE SOCKS": "exactly SIX small soft toddler socks, plain solid colors: two RED, two BLUE, two YELLOW, no pattern, no writing"
+ },
+ "learning": {
+  "goal": "Match socks into pairs by color (same + same = a pair) while helping Daddy at home.",
+  "target_words": [
+   "pair",
+   "match",
+   "same",
+   "red / blue / yellow"
+  ],
+  "shown_how": "f1 red sock on her head + mixed pile; f2 she holds the two red socks; f3 the two blue socks (red pair neat on the table); f4 the two yellow socks (red + blue pairs neat); f5 three neat pairs in a row red-blue-yellow",
+  "song_repeats": "pair 0:06, 0:09, 0:12, 0:18, 0:24; match 0:03 (x2); same 0:18 (x2); help 0:03, 0:27",
+  "interactive_moment": "0:20 'Red goes with...? Hmm?' – humming pause 22.0-24.0 – answer 0:24 'Red! A pair! Yay!'",
+  "fact_check": "colors pure red/blue/yellow, each pair two same-colored socks; f4/f5 rows counted at full size (2+2 / 2+2+2); hook pile is a deliberately messy heap (no number sung)",
+  "modeling": "Ava helps Daddy with a real household job, calmly and proudly; Daddy praises her; nobody touches",
+  "toddler_fit": "simple words, bright and calm, funny sock-on-head hook, faces big, nothing scary",
+  "fun_mechanics": [
+   "funny surprise hook (sock on her head)",
+   "say it with me: pair / match / same",
+   "interactive question + pause",
+   "copy-me: wiggle your feet",
+   "loop ending"
+  ]
+ },
+ "story_order": {
+  "sock on head": "shot 1 only",
+  "red pair held": "shot 2",
+  "red pair on table": "shots 3-5",
+  "blue pair held": "shot 3",
+  "blue pair on table": "shots 4-5",
+  "yellow pair held": "shot 4",
+  "three pairs in a row": "shot 5"
+ },
+ "song": "lyria-3-clip-preview take 1, 30.2 s, gemini-flash-latest judged clean twice (voices/claps/daf only), transcript matches, pause 22.3-24.1",
+ "title": "Oops! A Sock on My Head! 🧦 Match the Socks with Baby Ava & Daddy | Learn Colors | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

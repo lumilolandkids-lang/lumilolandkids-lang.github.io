@@ -1,0 +1,11 @@
+[0.0:3.0] Oops! A sock on my head!
+[3.0:6.0] Match, match! I help my Daddy!
+[6.0:9.0] Red and red! A pair of socks!
+[9.0:12.0] Blue and blue! A pair of socks!
+[12.0:15.0] Yellow and yellow! A pair!
+[15.0:18.0] Wiggle your feet with me! Wiggle, wiggle!
+[18.0:20.0] Same and same! A pair!
+[20.0:22.0] Red goes with...? Hmm?
+[22.0:24.0] Hmm-hmm, hmm-hmm...
+[24.0:27.0] Red! A pair! Yay!
+[27.0:30.0] I help my Daddy! Bye bye, friends!

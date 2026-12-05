@@ -1,0 +1,81 @@
+{
+ "idea": "\"What's Missing?\" #5 (PLAYROOM, Jimmy in HOME onesie on the colorful puzzle foam mat beside a big white paper taped on the light blue wall): Baby Jimmy's toddler crayon drawing of a smiling SUN wiggles on the paper – but it has NO RAYS ('Oh no! My sun has no rays!'); 'Round and yellow... but no shine!'; Jimmy points at the empty paper and asks the viewer 'What's missing? Hmm?' (2 s humming pause) – 'Rays! Rays! Yellow sun rays!'; 'Magic crayon, draw with me! Rays all around!' – the glowing yellow magic crayon draws the rays line by line; chorus 'Shine, shine, shine! Sunshine rays!'; copy-me 'Arms out wide! Shine like the sun!' and 'Wiggle your fingers! Shine, shine, shine!'; 'Happy sun! Warm and bright!'. Loop: the hook framing again with the sun complete, 'Bye bye, sun! Bye bye, friends!'.",
+ "lesson": "Look carefully and spot what is missing: the sun is round and yellow and has rays that shine; stretch your arms out wide like sunshine.",
+ "calendar": "Saturday slot 1 – \"What's Missing?\" signature episode #5 (kitty tail 30 Oct, car wheel 14 Nov, snowman nose 21 Nov, bunny ear 28 Nov).",
+ "place": "PLAYROOM (reference image playroom.jpg)",
+ "star": "Jimmy",
+ "variety": {
+  "place": "PLAYROOM",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie with yellow star)",
+  "last_places": [
+   "LIVING ROOM",
+   "JIMMY'S ROOM",
+   "JIMMY'S ROOM"
+  ]
+ },
+ "characters": [
+  "BABY JIMMY: a cute chubby 1-year-old baby boy with fluffy curly ginger hair, big blue eyes, light freckles, rosy cheeks. wearing a light blue short-sleeve onesie with a small yellow star, barefoot."
+ ],
+ "supporting": "THE CRAYON SUN = a real toddler's crayon drawing of a simple cute SUN on a big sheet of white paper taped flat on the light blue wall: one big round circle with a wobbly thick orange crayon outline and bright yellow scribbly crayon fill, two black dot eyes, small pink cheeks and a curved happy smile, and EIGHT short, straight, thick yellow-orange crayon RAYS (simple lines) evenly spaced all around the circle, not touching the paper edges. Flat crayon drawing on paper, not a 3D object.",
+ "learning": {
+  "goal": "Spot the missing part: the crayon sun has no rays; Jimmy draws the rays – the sun is round, yellow and shines with rays.",
+  "target_words": [
+   "sun",
+   "rays",
+   "shine",
+   "round and yellow"
+  ],
+  "shown_how": "Hook/question: a big round yellow smiling crayon sun with NO rays and empty white paper around it beside Jimmy's face; shot 3 the glowing yellow magic crayon draws the rays; shots 4-5 the sun with eight rays, Jimmy stretching his arms out wide like sunshine.",
+  "song_repeats": "rays 0:00, 0:10 (x3), 0:13, 0:16 = 6x · sun 0:00, 0:10, 0:19, 0:25, 0:27 · shine 0:03, 0:16 (x3+sunshine), 0:19, 0:22 (x3)",
+  "interactive_moment": "0:05.8 'What's missing? Hmm?' + ~7.8-9.9 humming-only pause -> 0:09.9 'Rays! Rays! Yellow sun rays!' + cheer",
+  "copy_me": "arms out wide like the sun (0:19-0:22), wiggle your fingers (0:22-0:25), wave bye-bye",
+  "fact_check": "f0/f4 sun with eight rays; f1/f2/f3 no rays, empty paper; f3 crayon tip on empty paper, nothing drawn; no letters or numbers anywhere.",
+  "modeling": "Jimmy notices what is missing and fixes it himself by drawing; no wrong behaviour.",
+  "toddler_fit": "Simple words, one baby, soft daylight, big clear drawing beside his face, nothing scary."
+ },
+ "fun_mechanics": [
+  "surprise hook: the crayon sun has no rays",
+  "interactive pause: What's missing?",
+  "say-it-with-me: rays / shine",
+  "copy-me: arms out wide, wiggle your fingers",
+  "Magic crayon, draw with me! + loop ending + Bye bye, friends!"
+ ],
+ "story_order": {
+  "rays": "absent shots 1-2 (frames-to-video, same frame first and last), drawn in shot 3 (start frame: crayon tip on the empty paper), present shots 4-5"
+ },
+ "image_model": "nano-banana-2 on ViewMax: f0 2K (8 cr, base: full sun + bye wave) -> f1 hook = edit of f0 (rays erased + gasp, 1K 0 cr) -> f2 (points, hmm?) and f3 (magic crayon on empty paper) edits of f1; f4 edit of f0 (arms out wide). All first try; face vs sheet OK.",
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1 (frames-to-video f1->f1 8s)"
+  },
+  {
+   "role": "question What's missing?",
+   "frame": "f2 (frames-to-video f2->f2 8s)"
+  },
+  {
+   "role": "magic crayon draws the rays",
+   "frame": "f3 (image-to-video 8s)"
+  },
+  {
+   "role": "copy-me arms out wide / shine",
+   "frame": "f4 (image-to-video 8s)"
+  },
+  {
+   "role": "LOOP ENDING bye-bye",
+   "frame": "f0 (image-to-video 8s)"
+  }
+ ],
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "song_start": 0.0,
+  "vocals": "one little boy solo",
+  "note": "take 4 of 5, 30.5 s; takes 1-3 rejected by the gemini-flash-latest instrument judge (synth/bass/brass/bells); takes 4-5 clean twice after the stronger 'no beat production' style text; pause 7.8-9.9"
+ },
+ "title": "Oh No! My Sun Has No Rays! ☀️ What's Missing? | Learn with Baby Jimmy | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

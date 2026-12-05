@@ -1,0 +1,47 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Oh no, my sun has no rays!"
+    },
+    {
+      "t": 3.0,
+      "text": "Round and yellow, but no shine!"
+    },
+    {
+      "t": 6.0,
+      "text": "What's missing? Hmm?"
+    },
+    {
+      "t": 10.0,
+      "text": "Rays, rays, yellow sun rays"
+    },
+    {
+      "t": 13.0,
+      "text": "Magic crayon draw with me rays all around"
+    },
+    {
+      "t": 16.0,
+      "text": "Shine, shine, shine, sunshine rays"
+    },
+    {
+      "t": 19.5,
+      "text": "Arms out wide, shine like the sun"
+    },
+    {
+      "t": 22.5,
+      "text": "Wiggle your fingers, shine, shine, shine"
+    },
+    {
+      "t": 25.5,
+      "text": "Happy sun, warm and bright"
+    },
+    {
+      "t": 28.0,
+      "text": "Bye-bye sun, bye-bye friends!"
+    }
+  ]
+}

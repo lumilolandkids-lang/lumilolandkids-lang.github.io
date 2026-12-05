@@ -1,0 +1,10 @@
+[0.0:3.0] Oh no! My sun has no rays!
+[3.0:6.0] Round and yellow... but no shine!
+[6.0:8.0] What's missing? Hmm?
+[10.0:13.0] Rays! Rays! Yellow sun rays!
+[13.0:16.0] Magic crayon, draw with me! Rays all around!
+[16.0:19.0] Shine, shine, shine! Sunshine rays!
+[19.0:22.0] Arms out wide! Shine like the sun!
+[22.0:25.0] Wiggle your fingers! Shine, shine, shine!
+[25.0:27.0] Happy sun! Warm and bright!
+[27.0:30.0] Bye bye, sun! Bye bye, friends!

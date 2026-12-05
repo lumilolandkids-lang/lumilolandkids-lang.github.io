@@ -48,3 +48,4 @@ with `duration_seconds` 0.5-2.5 and `prompt_influence` 0.6.
 | bird_tweet.mp3 | happy little songbird "tweet tweet" chirp, cartoon (birds, winter bird feeder) | 1.5 s | 0.5–0.7 |
 | veggie_crunch.mp3 | one crunchy bite into a raw vegetable, crunch crunch (broccoli, carrot, apple bites) | 1.2 s | 0.7 |
 | toy_car_zoom_skid.mp3 | little toy car zooming fast with a short squeaky skid stop "zoom-zoom" (toy cars, fast moments) | 1.5 s | 0.5–0.7 |
+| magnet_click.mp3 | a metal spoon/lid snaps onto a toy magnet, crisp metallic click-clink (loud file, sound 0.13–0.65 s) | 0.7 s | 0.45–0.5 |

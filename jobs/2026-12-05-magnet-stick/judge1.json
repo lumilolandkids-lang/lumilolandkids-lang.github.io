@@ -1,0 +1,51 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Click! Wow, my spoon sticks!"
+    },
+    {
+      "t": 3.0,
+      "text": "Magnet, magnet, stick, stick, stick!"
+    },
+    {
+      "t": 6.2,
+      "text": "The lid goes click, it sticks too!"
+    },
+    {
+      "t": 9.3,
+      "text": "Magnet, magnet, stick, stick, stick!"
+    },
+    {
+      "t": 12.8,
+      "text": "Will the banana stick?"
+    },
+    {
+      "t": 14.5,
+      "text": "Hm? Hm hm hm, hm hm hm"
+    },
+    {
+      "t": 17.3,
+      "text": "No, no, the banana won't stick!"
+    },
+    {
+      "t": 20.6,
+      "text": "Shake with me, shake, shake, shake!"
+    },
+    {
+      "t": 23.4,
+      "text": "Spoon and lid, they stick, stick, stick!"
+    },
+    {
+      "t": 26.3,
+      "text": "Magnet, magnet!"
+    },
+    {
+      "t": 28.0,
+      "text": "Bye-bye, friends!"
+    }
+  ]
+}

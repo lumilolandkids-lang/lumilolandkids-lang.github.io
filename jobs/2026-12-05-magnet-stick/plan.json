@@ -1,0 +1,81 @@
+{
+ "idea": "Little science wonder – MAGNETS: what sticks? (Saturday slot 2; KITCHEN, Ava in HOME yellow dress sitting in her pink baby high chair with the white tray): hook 'Click! Wow! My spoon sticks!' – a silver spoon hangs by magic from the silver tip of her little red toy horseshoe magnet with sparkles, big delighted gasp; chorus 'Magnet, magnet! Stick, stick, stick!'; item 2 – a round silver jar lid on the tray hops up and clicks onto the other tip ('The lid goes click! It sticks too!'); question to the viewer 'Will the banana stick? Hmm?' (2 s humming pause) – she taps the magnet on a yellow banana, it stays on the tray: 'No, no! The banana won't stick!' (giggle, head shake); copy-me 'Shake with me! Shake, shake, shake!' – the spoon and lid stay on; review 'Spoon and lid! They stick, stick, stick!'. Loop: the hook framing again, spoon + lid on the magnet, banana on the tray, 'Magnet, magnet! Bye bye, friends!' wave.",
+ "lesson": "A magnet pulls some metal things: the metal spoon and the metal lid stick, the banana does not.",
+ "calendar": "Saturday slot 2 – Little science wonder (done before: seeds, float/sink, ice melts, wind; new: magnets)",
+ "place": "KITCHEN (reference kitchen.jpg)",
+ "star": "Ava",
+ "variety": {
+  "place": "KITCHEN",
+  "star": "Ava",
+  "outfit": "HOME (yellow dress)",
+  "last_places": [
+   "PLAYROOM",
+   "LIVING ROOM",
+   "LIVING ROOM"
+  ]
+ },
+ "characters": [
+  "BABY AVA: a cute chubby 1-year-old baby girl with short fluffy curly brown hair, one small curly ponytail on top with a sparkly pink star hair clip, big brown eyes, rosy cheeks. wearing a soft yellow dress with ruffle sleeves and a small pink flower, and pink baby shoes with bows."
+ ],
+ "supporting": "SUPPORTING OBJECTS (cute, simple, toy-like, no writing): THE MAGNET = ONE big chunky toy HORSESHOE MAGNET (a thick U shape), glossy bright RED with two shiny SILVER tips, about as tall as Ava's face, completely plain – NO letters, no N, no S, no writing on it. THE SPOON = ONE shiny silver metal baby spoon. THE LID = ONE round shiny silver metal jar lid, plain, no writing. THE BANANA = ONE bright yellow banana.",
+ "learning": {
+  "goal": "A magnet pulls some metal things: the metal spoon and the metal lid stick, the banana does not.",
+  "target_words": [
+   "magnet",
+   "stick",
+   "click",
+   "metal"
+  ],
+  "shown_how": "Red toy horseshoe magnet beside Ava's face: the spoon hangs from it (hook), the lid hops up and clicks on (shot 2), the magnet taps the banana and the banana stays on the tray (shot 3), shaking keeps spoon + lid on (shot 4).",
+  "song_repeats": "magnet 0:03 (x2), 0:09 (x2), 0:26 (x2) = 6x; stick 0:00, 0:03 (x3), 0:06, 0:09 (x3), 0:12, 0:17, 0:23 (x3); click 0:00, 0:06",
+  "interactive_moment": "0:12.8 'Will the banana stick? Hmm?' + humming pause ~14.5-17.0 -> 0:17.3 'No, no! The banana won't stick!' + confetti/cheer",
+  "copy_me": "Shake with me! Shake, shake, shake! (0:20-0:23), wave bye-bye",
+  "fact_check": "Steel spoon and tinplate jar lid are attracted by a magnet; a banana is not. Wording says 'some metal things' (not all metals are magnetic). Toy magnet is big and chunky (no small swallowable magnets). No letters N/S on the magnet, no text anywhere.",
+  "modeling": "Ava tests, guesses and observes – simple science thinking; no wrong behaviour.",
+  "toddler_fit": "One baby, simple words, big objects beside her face, calm kitchen, nothing scary."
+ },
+ "fun_mechanics": [
+  "surprise hook: the spoon jumps onto the magnet – click!",
+  "say-it-with-me: Magnet, magnet! Stick, stick, stick!",
+  "interactive pause: Will the banana stick?",
+  "copy-me: Shake with me!",
+  "loop ending + Bye bye, friends!"
+ ],
+ "story_order": {
+  "lid": "on tray shot 2 start, stuck from its click in shot 2 on",
+  "banana": "absent shots 1-2, on the tray from shot 3 on"
+ },
+ "shots": [
+  {
+   "role": "HOOK spoon sticks",
+   "frame": "f1"
+  },
+  {
+   "role": "item 2: lid hops up, click",
+   "frame": "f2->f2b"
+  },
+  {
+   "role": "question: will the banana stick? no",
+   "frame": "f3"
+  },
+  {
+   "role": "copy-me shake",
+   "frame": "f4"
+  },
+  {
+   "role": "LOOP ENDING bye-bye",
+   "frame": "f5"
+  }
+ ],
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "song_start": 0.0,
+  "vocals": "one little girl solo",
+  "note": "take 1, 30.0 s, judged voices/claps/hand drum only twice by gemini-flash-latest"
+ },
+ "title": "Click! My Spoon Sticks! 🧲 Magnets | Science for Toddlers with Baby Ava | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

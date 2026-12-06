@@ -1,0 +1,16 @@
+{
+ "hook": {"file": "runs/compile/2026-12-02-winter-zoo/final.mp4", "start": 0.0, "dur": 4.0},
+ "title": "This Week's Songs!",
+ "episodes": [
+  {"file": "runs/compile/2026-12-02-winter-zoo/final.mp4", "title": "Penguin, Seal and Owl"},
+  {"file": "runs/compile/2026-11-21-snowman-nose/final.mp4", "title": "My Snowman Has No Nose!"},
+  {"file": "runs/compile/2026-12-03-letter-e/final.mp4", "title": "E Is for Egg and Elephant"},
+  {"file": "runs/compile/2026-12-01-heart-star-moon/final.mp4", "title": "Heart, Star and Moon"},
+  {"file": "runs/compile/2026-11-30-count-to-twenty/final.mp4", "title": "Count Fingers and Toes to 20"},
+  {"file": "runs/compile/2026-12-05-magnet-stick/final.mp4", "title": "Magnets: My Spoon Sticks!"},
+  {"file": "runs/compile/2026-11-30-eat-veggies/final.mp4", "title": "Eat Your Veggies"},
+  {"file": "runs/compile/2026-12-03-shoes-on/final.mp4", "title": "Shoes On! I Can Do It"},
+  {"file": "runs/compile/2026-12-02-stay-close/final.mp4", "title": "Stay Close to Mommy"},
+  {"file": "runs/compile/2026-12-01-say-sorry/final.mp4", "title": "I'm Sorry, Biscuit!"}
+ ]
+}

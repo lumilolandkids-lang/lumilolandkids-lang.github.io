@@ -1,0 +1,11 @@
+[0.0:3.0] Whoa! A big snowball! Roll, roll, roll!
+[3.0:6.0] Big, big, big! At the bottom!
+[6.0:9.0] Roll your arms! Roll with me!
+[9.0:12.0] Middle one on top! Pat, pat, pat!
+[12.0:15.0] Little one on top! Hello, snowman!
+[15.0:18.0] Big, middle, little! Snowman, snowman!
+[18.0:20.0] Which one is little? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] The little one! On top! Yay!
+[25.0:28.0] Big, middle, little! Snowman, snowman!
+[28.0:30.0] Bye bye, friends!

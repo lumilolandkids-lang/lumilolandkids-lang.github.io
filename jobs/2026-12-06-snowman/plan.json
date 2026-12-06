@@ -1,0 +1,86 @@
+{
+ "idea": "Seasonal winter story (Sunday slot 2) – SNOW DAY: BUILD A SNOWMAN, big, middle, little (SUNNY PARK covered in fresh snow, Ava in WINTER outfit kneeling in the snow): hook 'Whoa! A big snowball! Roll, roll, roll!' – a big round snowball rolls in through the snow and stops right beside Baby Ava with a spray of sparkly snow, big gasp; 'Big, big, big! At the bottom!' (she pats the big snowball); copy-me 'Roll your arms! Roll with me!' (rolling-arms dance); 'Middle one on top! Pat, pat, pat!' (a smaller snowball on top, she pats it); 'Little one on top! Hello, snowman!' (the little head with pebble eyes, carrot nose and pebble smile, at her face height); chorus 'Big, middle, little! Snowman, snowman!'; she points and asks the viewer 'Which one is little? Hmm?' (2 s humming pause) – 'The little one! On top! Yay!' + cheer + confetti; chorus again. Loop: the hook framing with the finished snowman, bye-bye wave.",
+ "lesson": "Put sizes in order – big at the bottom, middle, little on top – while building a snowman in winter.",
+ "calendar": "Sunday 6 Dec 2026, New York 08:42 = slot 2 = Seasonal / holiday story (snow day, early December).",
+ "place": "SUNNY PARK (reference park.jpg) covered in fresh snow",
+ "star": "Ava",
+ "variety": {
+  "place": "SUNNY PARK",
+  "star": "Ava",
+  "outfit": "WINTER (puffy pink jacket, yellow knitted hat with pompom, pink mittens) – star clip in the curls under the hat",
+  "last_places": [
+   "LITTLE STARS NURSERY",
+   "KITCHEN",
+   "PLAYROOM"
+  ]
+ },
+ "characters": [
+  "BABY AVA: a cute chubby 1-year-old baby girl with short fluffy curly brown hair, one small curly ponytail on top with a sparkly pink star hair clip, big brown eyes, rosy cheeks. wearing a puffy pink jacket, a yellow knitted hat with a pompom and pink mittens."
+ ],
+ "supporting_objects": "BIG SNOWBALL, MIDDLE SNOWBALL, LITTLE SNOWBALL head (pebble eyes, carrot nose, pebble smile) – see prompts/common.txt",
+ "shots": [
+  {
+   "role": "HOOK – big snowball rolls in, gasp",
+   "frame": "f1 (2K, image-to-video on the full frame; f1c = tight crop used as edit base)"
+  },
+  {
+   "role": "item 1 BIG – pats it + copy-me roll your arms",
+   "frame": "f2"
+  },
+  {
+   "role": "item 2 MIDDLE on top – pat",
+   "frame": "f3 (shot3 = frames-to-video redo; first take lost her hat)"
+  },
+  {
+   "role": "item 3 LITTLE head – snowman, question 'Which one is little?'",
+   "frame": "f4"
+  },
+  {
+   "role": "LOOP ENDING – snowman, bye-bye wave",
+   "frame": "f5 (edit of the hook framing)"
+  },
+  {
+   "role": "extra chorus clip – claps, arms up (f4 -> f5 frames-to-video)",
+   "frame": "f4/f5"
+  }
+ ],
+ "story_order": {
+  "big": "f1 rolling in, f2-f5 present",
+  "middle": "f1-f2 absent, f3 on top, f4-f5 present",
+  "little head": "f1-f3 absent, f4-f5 on top"
+ },
+ "learning": {
+  "goal": "Name and order three sizes – big, middle, little – by building a snowman (big at the bottom, little on top).",
+  "target_words": [
+   "big",
+   "middle",
+   "little",
+   "snowman"
+  ],
+  "shown_how": "Three real white snowballs of clearly different sizes stacked in one column beside Ava: exactly 1 (hook, big), 2 (middle), 3 (little head) – counted in every frame; no letters/numbers anywhere.",
+  "song_repeats": "big x5 (0:00, 0:03 x3, 0:15, 0:25), middle x3 (0:09, 0:15, 0:25), little x5 (0:12, 0:15, 0:18, 0:22, 0:25), snowman x5 (0:13.5, 0:15 x2, 0:25 x2)",
+  "interactive_moment": "0:18 'Which one is little? Hmm?' + 20.0-22.0 humming-only pause (transcription confirmed) -> 0:22 'The little one! On top! Yay!' + cheer + confetti",
+  "copy_me": "'Roll your arms! Roll with me!' (0:06) and clapping on both choruses",
+  "fact_check": "exactly 1 -> 2 -> 3 snowballs, sizes clearly big > middle > little, little on top; a snowman really is built biggest at the bottom",
+  "modeling": "positive only: playing in snow dressed warmly (hat, jacket, mittens), patting gently, cheering",
+  "toddler_fit": "simple 2-4 word lines, one baby, big face, soft snowy park, nothing scary"
+ },
+ "mechanics": [
+  "surprise (snowball rolls in)",
+  "copy-me roll your arms + clap",
+  "interactive pause question"
+ ],
+ "song": "lyria-3-clip-preview take 4 (take 1 judged synth/drum kit; takes 3-4 clean 3x; take 4 timing closest to the timestamps), 30.1 s, -14.3 dB",
+ "sfx": [
+  "sfx/snowball_roll_stop.mp3 (new)",
+  "sfx/snow_plop.mp3 (new)",
+  "sfx/sparkle_chime.mp3",
+  "sfx/question_boing.mp3",
+  "sfx/toddlers_cheer_clap.mp3"
+ ],
+ "title": "Whoa! A Big Snowball! ⛄ Build a Snowman with Baby Ava | Big, Middle, Little | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

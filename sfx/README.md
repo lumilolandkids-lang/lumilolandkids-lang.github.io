@@ -49,3 +49,5 @@ with `duration_seconds` 0.5-2.5 and `prompt_influence` 0.6.
 | veggie_crunch.mp3 | one crunchy bite into a raw vegetable, crunch crunch (broccoli, carrot, apple bites) | 1.2 s | 0.7 |
 | toy_car_zoom_skid.mp3 | little toy car zooming fast with a short squeaky skid stop "zoom-zoom" (toy cars, fast moments) | 1.5 s | 0.5–0.7 |
 | magnet_click.mp3 | a metal spoon/lid snaps onto a toy magnet, crisp metallic click-clink (loud file, sound 0.13–0.65 s) | 0.7 s | 0.45–0.5 |
+| snowball_roll_stop.mp3 | a big snowball rolls through soft snow with a crunchy swoosh and a soft thump stop (snow, snowman hooks) | 1.1 s | 0.8 |
+| snow_plop.mp3 | soft fluffy snow plop, a snowball lands on another (very quiet file, max -26 dB) | 0.5 s | 3.0 |

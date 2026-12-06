@@ -1,0 +1,91 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Whoa, a big snowball!"
+    },
+    {
+      "t": 2.1,
+      "text": "Roll, roll, roll"
+    },
+    {
+      "t": 3.4,
+      "text": "Big, big, big"
+    },
+    {
+      "t": 4.9,
+      "text": "At the bottom"
+    },
+    {
+      "t": 6.3,
+      "text": "Roll your arms"
+    },
+    {
+      "t": 7.3,
+      "text": "Roll with me"
+    },
+    {
+      "t": 8.7,
+      "text": "Middle one on top"
+    },
+    {
+      "t": 10.3,
+      "text": "Pat, pat, pat"
+    },
+    {
+      "t": 11.9,
+      "text": "Little one on top"
+    },
+    {
+      "t": 13.4,
+      "text": "Hello, snowman!"
+    },
+    {
+      "t": 15.0,
+      "text": "Big, middle, little"
+    },
+    {
+      "t": 16.5,
+      "text": "Snowman, snowman"
+    },
+    {
+      "t": 18.0,
+      "text": "Which one is little?"
+    },
+    {
+      "t": 19.8,
+      "text": "Hm?"
+    },
+    {
+      "t": 20.8,
+      "text": "Mm-hm, mm-hm"
+    },
+    {
+      "t": 22.3,
+      "text": "The little one"
+    },
+    {
+      "t": 23.4,
+      "text": "On top"
+    },
+    {
+      "t": 24.3,
+      "text": "Yay!"
+    },
+    {
+      "t": 25.1,
+      "text": "Big, middle, little"
+    },
+    {
+      "t": 26.6,
+      "text": "Snowman, snowman"
+    },
+    {
+      "t": 28.1,
+      "text": "Bye-bye, friends!"
+    }
+  ]
+}

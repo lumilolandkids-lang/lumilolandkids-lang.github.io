@@ -1,0 +1,74 @@
+{
+ "idea": "Sunday review song (slot 1) – SHAPES heart, star, moon (the week's best words, from Tuesday's 'Wow! A Big Red Heart!' library Short) in a NEW story at LITTLE STARS NURSERY (Jimmy in HOME onesie at a small round light-wood table with a light-wood shape-sorter box): hook 'Pop! Wow! A shiny yellow star!' – a chunky yellow foam star pops up out of the shape box right beside Baby Jimmy's face, big gasp; 'Star, star, star! A yellow star!'; copy-me 'Stretch like a star! Arms out wide!' (he stretches both arms wide); 'Pop! A heart! A big red heart!' (red heart pops out, he claps); 'Pop! A moon! A little blue moon!' (blue crescent moon pops out, he points); chorus 'Heart, star, moon! Clap with me!'; he asks the viewer 'Which one is the heart? Hmm?' (2 s humming pause) – 'The red heart! Yay!'; lesson chorus 'Heart, star, moon! Shapes, shapes, shapes!'. Loop: the hook framing again, star, heart and moon standing in a neat row on the table, bye-bye wave.",
+ "lesson": "Name three shapes: heart, star, moon (review).",
+ "place": "LITTLE STARS NURSERY",
+ "star": "Jimmy",
+ "characters": {
+  "Jimmy": "HOME (light blue onesie with a small yellow star, barefoot)"
+ },
+ "variety": {
+  "place": "LITTLE STARS NURSERY",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie)",
+  "last_places": [
+   "KITCHEN",
+   "PLAYROOM",
+   "LIVING ROOM"
+  ]
+ },
+ "learning": {
+  "goal": "Recognise and name three shapes: star, heart and moon (Sunday review of Tuesday's shapes Short).",
+  "target_words": [
+   "star",
+   "heart",
+   "moon",
+   "shapes"
+  ],
+  "shown_how": "Three chunky foam shapes in pure single colors (yellow star, red heart, blue crescent moon), each as big as Jimmy's face, pop out of a light-wood shape-sorter box one by one beside his face, then stand in a neat row on the table; no other stars/hearts/moons in the frame (background star cushion edited/cropped out).",
+  "song_repeats": "star x5 (0:00, 0:03 x4, 0:06, 0:15, 0:25), heart x5 (0:09 x2, 0:15, 0:18, 0:22, 0:25), moon x4 (0:12 x2, 0:15, 0:25)",
+  "interactive_moment": "0:18 'Which one is the heart? Hmm?' + 2 s humming pause 0:20-0:22, answer 0:22",
+  "fact_check": "exactly one star (5 points, yellow), one heart (red), one crescent moon (blue) – counted in every frame; each appears only from its own shot (story order table)",
+  "modeling": "positive only: playing, naming, stretching, clapping, waving",
+  "toddler_fit": "simple 2–4 word lines, bright calm nursery, big face, nothing scary"
+ },
+ "story_order": {
+  "star": "f1 popping, f2–f5 on the table",
+  "heart": "f1–f2 absent, f3 popping, f4–f5 on the table",
+  "moon": "f1–f3 absent, f4 popping, f5 on the table"
+ },
+ "mechanics": [
+  "surprise pops",
+  "copy-me stretch like a star + clap with me",
+  "interactive pause question"
+ ],
+ "shots": [
+  {
+   "role": "HOOK",
+   "frame": "f1r1"
+  },
+  {
+   "role": "item1 star + copy-me stretch",
+   "frame": "f2"
+  },
+  {
+   "role": "item2 heart pops, clap",
+   "frame": "f3"
+  },
+  {
+   "role": "item3 moon pops, point",
+   "frame": "f4"
+  },
+  {
+   "role": "LOOP ENDING – row of three, wave",
+   "frame": "f5"
+  }
+ ],
+ "song": "song_prompt.txt (lyria-3-clip-preview, judged clean twice by gemini-flash-latest)",
+ "sfx": [
+  "sfx/box_lid_pop.mp3",
+  "sfx/pop.mp3",
+  "sfx/sparkle_chime.mp3",
+  "sfx/question_boing.mp3",
+  "sfx/toddlers_cheer_clap.mp3"
+ ]
+}

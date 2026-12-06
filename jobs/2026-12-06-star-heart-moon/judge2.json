@@ -1,0 +1,68 @@
+{
+ "pitched_instruments": [],
+ "drum_kit": false,
+ "voices_claps_handdrum_only": true,
+ "singer": "adult",
+ "transcript": [
+  {
+   "start": 0.0,
+   "end": 0.9,
+   "text": "Pop!"
+  },
+  {
+   "start": 0.9,
+   "end": 3.0,
+   "text": "Wow, a shiny yellow star!"
+  },
+  {
+   "start": 3.0,
+   "end": 6.1,
+   "text": "Star, star, star, a yellow star!"
+  },
+  {
+   "start": 6.1,
+   "end": 9.1,
+   "text": "Stretch like a star, arms out wide!"
+  },
+  {
+   "start": 9.1,
+   "end": 12.1,
+   "text": "Pop a heart, a big red heart!"
+  },
+  {
+   "start": 12.1,
+   "end": 15.3,
+   "text": "Pop a moon, a little blue moon!"
+  },
+  {
+   "start": 15.3,
+   "end": 18.2,
+   "text": "Heart, star, moon, clap with me!"
+  },
+  {
+   "start": 18.2,
+   "end": 19.9,
+   "text": "Which one is the heart?"
+  },
+  {
+   "start": 19.9,
+   "end": 22.0,
+   "text": "Hmm, hmm, hmm, hmm."
+  },
+  {
+   "start": 22.0,
+   "end": 24.5,
+   "text": "The red heart! Yay!"
+  },
+  {
+   "start": 24.5,
+   "end": 28.1,
+   "text": "Heart, star, moon, shapes, shapes, shapes!"
+  },
+  {
+   "start": 28.1,
+   "end": 30.0,
+   "text": "Bye-bye, friends!"
+  }
+ ]
+}

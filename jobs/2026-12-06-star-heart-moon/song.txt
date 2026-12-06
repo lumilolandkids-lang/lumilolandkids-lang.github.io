@@ -1,0 +1,11 @@
+[0.0:3.0] Pop! Wow! A shiny yellow star!
+[3.0:6.0] Star, star, star! A yellow star!
+[6.0:9.0] Stretch like a star! Arms out wide!
+[9.0:12.0] Pop! A heart! A big red heart!
+[12.0:15.0] Pop! A moon! A little blue moon!
+[15.0:18.0] Heart, star, moon! Clap with me!
+[18.0:20.0] Which one is the heart? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] The red heart! Yay!
+[25.0:28.0] Heart, star, moon! Shapes, shapes, shapes!
+[28.0:30.0] Bye bye, friends!

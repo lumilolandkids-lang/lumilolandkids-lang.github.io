@@ -51,3 +51,4 @@ with `duration_seconds` 0.5-2.5 and `prompt_influence` 0.6.
 | magnet_click.mp3 | a metal spoon/lid snaps onto a toy magnet, crisp metallic click-clink (loud file, sound 0.13–0.65 s) | 0.7 s | 0.45–0.5 |
 | snowball_roll_stop.mp3 | a big snowball rolls through soft snow with a crunchy swoosh and a soft thump stop (snow, snowman hooks) | 1.1 s | 0.8 |
 | snow_plop.mp3 | soft fluffy snow plop, a snowball lands on another (very quiet file, max -26 dB) | 0.5 s | 3.0 |
+| drink_glug_ahh.mp3 | toddler drinks water "glug glug glug" + happy "ahh" (drinking moments; sound 0–0.45 s and 1.27–1.77 s) | 2.0 s | 0.8 |

@@ -1,0 +1,11 @@
+[0.0:3.0] Oh no! My flower is thirsty!
+[3.0:6.0] Water, water! Splash, splash, splash!
+[6.0:9.0] Up, up, up! My flower stands tall!
+[9.0:12.0] I am thirsty too! Glug, glug, glug!
+[12.0:15.0] Drink your water! Drink your water!
+[15.0:17.0] Glug, glug! Drink with me!
+[17.0:20.0] Thirsty? What do we drink? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Water! Yummy water! Yay!
+[25.0:28.0] Stand up tall like my flower!
+[28.0:30.0] Bye bye, friends!

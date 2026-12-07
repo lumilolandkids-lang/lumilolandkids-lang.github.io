@@ -1,0 +1,51 @@
+{
+ "pitched_instruments": [],
+ "drum_kit": false,
+ "voices_claps_handdrum_only": true,
+ "transcript": [
+  {
+   "t": 0.0,
+   "text": "Oh no, my flower is thirsty"
+  },
+  {
+   "t": 3.4,
+   "text": "Water, water, splash, splash, splash"
+  },
+  {
+   "t": 6.2,
+   "text": "Up, up, up, my flower stands tall"
+  },
+  {
+   "t": 9.2,
+   "text": "I am thirsty too"
+  },
+  {
+   "t": 11.0,
+   "text": "Glug, glug, glug, drink your water"
+  },
+  {
+   "t": 13.5,
+   "text": "Drink your water"
+  },
+  {
+   "t": 15.2,
+   "text": "Glug, glug, glug, drink with me"
+  },
+  {
+   "t": 17.5,
+   "text": "Thirsty? What do we drink? Hmm?"
+  },
+  {
+   "t": 22.2,
+   "text": "Water! Yummy water! Yay!"
+  },
+  {
+   "t": 25.0,
+   "text": "Stand up tall like my flower!"
+  },
+  {
+   "t": 28.3,
+   "text": "Bye-bye friends!"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Pop! Wow, five little teddies,"
+    },
+    {
+      "t": 3.0,
+      "text": "Time for bed, countdown with me!"
+    },
+    {
+      "t": 6.0,
+      "text": "In you go, four, four, four"
+    },
+    {
+      "t": 9.0,
+      "text": "In you go, three, three, three"
+    },
+    {
+      "t": 12.0,
+      "text": "In you go, two, two, two"
+    },
+    {
+      "t": 15.0,
+      "text": "In you go, one, one, one"
+    },
+    {
+      "t": 18.0,
+      "text": "How many now?"
+    },
+    {
+      "t": 20.0,
+      "text": "Hmm, hmm-hmm-hmm"
+    },
+    {
+      "t": 22.0,
+      "text": "Zero! All in bed, yay!"
+    },
+    {
+      "t": 25.0,
+      "text": "Five, four, three, two, one"
+    },
+    {
+      "t": 28.0,
+      "text": "Pop! Bye-bye, friends!"
+    }
+  ]
+}

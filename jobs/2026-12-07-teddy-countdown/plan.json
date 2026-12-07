@@ -1,0 +1,81 @@
+{
+ "idea": "Numbers & counting (Monday slot 1) – COUNT DOWN 5 to 1 and ZERO, the next step after counting up to 5, 10 and 20 (JIMMY'S ROOM, Jimmy in PAJAMAS sitting on the round blue rug behind his open blue toy box with yellow stars): hook 'Pop! Wow! Five little teddies!' – five little golden-brown teddies with red bows pop up out of the toy box right in front of him, big gasp; 'Time for bed! Count down with me!'; he tucks them into the box one by one – 'In you go! Four, four, four!' … 'Three' … 'Two' … 'One'; he asks the viewer 'How many now? Hmm?' (2 s humming pause) – 'Zero! All in bed! Yay!'; copy-me countdown chorus with claps 'Five, four, three, two, one!'. Loop: Pop! the five teddies are back on the box edge, bye-bye wave.",
+ "lesson": "Count down from 5 to 1 and zero.",
+ "place": "JIMMY'S ROOM",
+ "star": "Jimmy",
+ "characters": {
+  "Jimmy": "PAJAMAS (soft light blue pajamas with tiny yellow stars and moons, barefoot)"
+ },
+ "variety": {
+  "place": "JIMMY'S ROOM",
+  "star": "Jimmy",
+  "outfit": "PAJAMAS (light blue with tiny yellow stars and moons)",
+  "last_places": [
+   "SUNNY PARK",
+   "LITTLE STARS NURSERY",
+   "KITCHEN"
+  ]
+ },
+ "learning": {
+  "goal": "Count DOWN from 5 to 1 and zero – the next numbers step after counting up to 5, 10 and 20.",
+  "target_words": [
+   "five",
+   "four",
+   "three",
+   "two",
+   "one",
+   "zero"
+  ],
+  "shown_how": "Five identical little golden-brown teddies with red bows sit in a neat row on the edge of Jimmy's open blue toy box; he tucks one into the box per line, so the visible count is always the number sung (counted in every frame and clip).",
+  "song_repeats": "each number 3x in its line (0:06-0:18) + countdown chorus 0:25; 'five' 0:00,0:25; 'zero' 0:22",
+  "interactive_moment": "0:18 'How many now? Hmm?' + 2 s humming pause 0:20-0:22, answer 'Zero! All in bed! Yay!' 0:22",
+  "fact_check": "counts per cut: hook 5, 0:04 5, 0:06 4, 0:10 3, 0:13 2, 0:16 1, 0:19 0; recap 0:25-0:28 5/4/3/2/1 verified at full res; loop 5",
+  "modeling": "tidy, gentle bedtime routine with toys",
+  "toddler_fit": "short 2-4 word lines, calm bedroom, face big, nothing scary"
+ },
+ "mechanics": [
+  "surprise pop (and pop back at the loop)",
+  "say-it-with-me countdown + clap countdown chorus",
+  "interactive pause question"
+ ],
+ "story_order": "teddies in the box are never shown out again until the loop 'Pop!' (the joke: they jump back out)",
+ "shots": [
+  {
+   "role": "HOOK pop 5",
+   "frame": "f1"
+  },
+  {
+   "role": "5->4 (frames-to-video p5->p4; middle 1.2-3.4 s unusable: duplicated teddies)",
+   "frame": "p5"
+  },
+  {
+   "role": "4->0 (C1 tucked all in: used 4-state start + zero clapping end)",
+   "frame": "p4"
+  },
+  {
+   "role": "3",
+   "frame": "p3"
+  },
+  {
+   "role": "2",
+   "frame": "p2"
+  },
+  {
+   "role": "1->0 + curious question",
+   "frame": "p1"
+  },
+  {
+   "role": "LOOP 5 back, wave",
+   "frame": "l5"
+  }
+ ],
+ "song": "song_prompt.txt (lyria-3-clip-preview take 1, gemini-flash-latest judge clean twice)",
+ "sfx": [
+  "sfx/box_lid_pop.mp3",
+  "sfx/sparkle_chime.mp3",
+  "sfx/toddlers_gasp.mp3",
+  "sfx/snow_plop.mp3",
+  "sfx/question_boing.mp3",
+  "sfx/toddlers_cheer_clap.mp3"
+ ]
+}

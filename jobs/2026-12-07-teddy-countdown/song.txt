@@ -1,0 +1,11 @@
+[0.0:3.0] Pop! Wow! Five little teddies!
+[3.0:6.0] Time for bed! Count down with me!
+[6.0:9.0] In you go! Four, four, four!
+[9.0:12.0] In you go! Three, three, three!
+[12.0:15.0] In you go! Two, two, two!
+[15.0:18.0] In you go! One, one, one!
+[18.0:20.0] How many now? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Zero! All in bed! Yay!
+[25.0:28.0] Five, four, three, two, one!
+[28.0:30.0] Pop! Bye bye, friends!

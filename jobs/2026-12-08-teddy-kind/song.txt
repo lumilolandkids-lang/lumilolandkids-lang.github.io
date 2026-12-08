@@ -1,0 +1,11 @@
+[0.0:3.0] Oh no! Teddy is sad!
+[3.0:6.0] Are you okay? Are you okay, Teddy?
+[6.0:9.0] A bandage for your paw! Stick, stick, stick!
+[9.0:12.0] Be kind, be kind! Help a friend!
+[12.0:15.0] Boom, boom! Listen to your heart!
+[15.0:18.0] Hand on your heart! Boom, boom, boom!
+[18.0:20.0] How does Teddy feel? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Happy! Teddy is happy! Yay!
+[25.0:28.0] Be kind, be kind! Help a friend!
+[28.0:30.0] Bye bye, friends!

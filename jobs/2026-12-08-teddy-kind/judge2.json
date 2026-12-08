@@ -1,0 +1,63 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Oh no!"
+    },
+    {
+      "t": 1.2,
+      "text": "Teddy is sad."
+    },
+    {
+      "t": 3.0,
+      "text": "Are you okay?"
+    },
+    {
+      "t": 4.1,
+      "text": "Are you okay, Teddy?"
+    },
+    {
+      "t": 6.0,
+      "text": "A bandage for your paw, stick, stick, stick."
+    },
+    {
+      "t": 9.3,
+      "text": "Be kind, be kind, help a friend."
+    },
+    {
+      "t": 12.3,
+      "text": "Boom, boom, listen to your heart"
+    },
+    {
+      "t": 15.1,
+      "text": "Hand on your heart"
+    },
+    {
+      "t": 16.7,
+      "text": "Boom, boom, boom, how does Teddy feel?"
+    },
+    {
+      "t": 19.5,
+      "text": "Hmm? Hmm-hmm-hmm, hmm-hmm-hmm"
+    },
+    {
+      "t": 22.3,
+      "text": "Happy! Teddy is happy!"
+    },
+    {
+      "t": 24.4,
+      "text": "Yay!"
+    },
+    {
+      "t": 25.1,
+      "text": "Be kind, be kind, help a friend."
+    },
+    {
+      "t": 28.5,
+      "text": "Bye-bye, friends!"
+    }
+  ]
+}

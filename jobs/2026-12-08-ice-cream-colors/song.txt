@@ -1,0 +1,11 @@
+[0.0:3.0] Plop! Wow! A pink ice cream!
+[3.0:6.0] Pink, pink! Strawberry pink!
+[6.0:9.0] Plop! Here comes brown!
+[9.0:12.0] Brown, brown! Chocolate brown!
+[12.0:15.0] Plop! Here comes white!
+[15.0:18.0] White, white! Vanilla white!
+[18.0:20.0] Which one is brown? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] Brown! In the middle! Yay!
+[25.0:28.0] Pink, brown, white! Clap, clap, clap!
+[28.0:30.0] Yum, yum! Bye bye, friends!

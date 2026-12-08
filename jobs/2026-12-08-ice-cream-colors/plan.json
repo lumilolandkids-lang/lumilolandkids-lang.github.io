@@ -1,0 +1,30 @@
+{
+ "idea": "Colors & shapes – colors #3: PINK, BROWN, WHITE (Tuesday slot 1; THE MALL ice cream shop, Jimmy in OUTDOOR outfit at a small round mint-green table): hook 'Plop! Wow! A pink ice cream!' – a big round PINK scoop plops onto the empty waffle cone standing beside his face, big gasp; 'Pink, pink! Strawberry pink!' (he points); 'Plop! Here comes brown!' – a chocolate BROWN scoop lands on top; 'Brown, brown! Chocolate brown!'; 'Plop! Here comes white!' – a vanilla WHITE scoop lands on top (he claps); 'White, white! Vanilla white!'; question to the viewer 'Which one is brown? Hmm?' (2 s humming pause) – 'Brown! In the middle! Yay!'; copy-me clap chorus 'Pink, brown, white! Clap, clap, clap!'; 'Yum, yum! Bye bye, friends!'. Loop: same framing as the hook, three scoops on the cone, bye-bye wave.",
+ "lesson": "Colors pink, brown and white (+ 'in the middle').",
+ "place": "THE MALL",
+ "star": "Jimmy",
+ "characters": {"Jimmy": "OUTDOOR: light blue t-shirt with a small yellow star, navy blue shorts and white sneakers with yellow laces"},
+ "variety": {"place": "THE MALL", "star": "Jimmy", "outfit": "OUTDOOR", "last_places": ["HOUSE OUTSIDE", "JIMMY'S ROOM", "SUNNY PARK"], "note": "backlog published today: LITTLE STARS NURSERY (colors blue/orange/purple) – different colors, different place"},
+ "learning": {
+  "goal": "Name the colors pink, brown and white (and find the one in the middle).",
+  "target_words": ["pink", "brown", "white", "in the middle"],
+  "shown_how": "one big plain solid-color scoop per color lands on one waffle cone beside Jimmy's face, in song order: pink (bottom), brown (middle), white (top)",
+  "song_repeats": "pink 0:00, 0:03 (x3), 0:25; brown 0:06, 0:09 (x3), 0:18, 0:22, 0:25; white 0:12, 0:15 (x3), 0:25",
+  "interactive_moment": "0:18 'Which one is brown? Hmm?' – humming pause 0:20–0:22 – answer 'Brown! In the middle! Yay!' 0:22",
+  "fact_check": "strawberry = pink, chocolate = brown, vanilla = white; exactly 1, 2, then 3 scoops in the frames; brown is the middle scoop",
+  "modeling": "Jimmy names each color, waits for the viewer's answer, claps and says thank-you-style 'yum, yum'; a small treat, no overeating shown",
+  "toddler_fit": "one baby, one cone, three big plain colors; simple words; nothing scary",
+  "mechanics": ["surprise: plop! scoops land", "say it with me (each color x3)", "interactive pause", "copy-me clap chorus"]
+ },
+ "story_order": {"pink": "shots 1-6 (appears in hook)", "brown": "absent s1-s2, lands s3, present s4-s6", "white": "absent s1-s3, lands s4, present s5-s6"},
+ "shots": [
+  {"role": "HOOK pink plops", "frame": "c1"},
+  {"role": "pink – points", "frame": "c2"},
+  {"role": "brown plops on top", "frame": "c3"},
+  {"role": "white plops on top, clap", "frame": "c4"},
+  {"role": "question 'which one is brown? hmm?' + answer", "frame": "c5"},
+  {"role": "LOOP ENDING wave, 3 scoops", "frame": "c6"}
+ ],
+ "song": "song_prompt.txt (lyria-3-clip-preview take 2; take 1 rejected: judge heard synth/bass/drum kit)",
+ "sfx": ["sfx/snow_plop.mp3 on each scoop", "sfx/sparkle_chime.mp3 hook", "sfx/toddlers_gasp.mp3 hook", "sfx/question_boing.mp3 question", "sfx/toddlers_cheer_clap.mp3 answer"]
+}

@@ -1,0 +1,63 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Plop! Wow, a pink ice cream!"
+    },
+    {
+      "t": 2.6,
+      "text": "Pink, pink, strawberry pink."
+    },
+    {
+      "t": 6.0,
+      "text": "Plop!"
+    },
+    {
+      "t": 7.3,
+      "text": "Here comes brown."
+    },
+    {
+      "t": 8.9,
+      "text": "Brown, brown, chocolate brown."
+    },
+    {
+      "t": 12.0,
+      "text": "Plop! Plop!"
+    },
+    {
+      "t": 13.4,
+      "text": "Here comes white."
+    },
+    {
+      "t": 15.0,
+      "text": "White, white, vanilla white."
+    },
+    {
+      "t": 18.0,
+      "text": "Which one is brown?"
+    },
+    {
+      "t": 20.0,
+      "text": "Hmm, hmm-hmm, hmm-hmm, hmm."
+    },
+    {
+      "t": 22.4,
+      "text": "Brown! In the middle!"
+    },
+    {
+      "t": 24.3,
+      "text": "Yay!"
+    },
+    {
+      "t": 25.2,
+      "text": "Pink, brown, white, clap, clap, clap, yum, yum!"
+    },
+    {
+      "t": 29.2,
+      "text": "Bye-bye friends!"
+    }
+  ]
+}

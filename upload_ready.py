@@ -23,8 +23,8 @@ import pipeline as P
 
 
 def build_meta(job):
-    # her rule 24 Nov 2026 (SKILL.md rule 18): publish at once, never schedule
-    job = dict(job, publish_at=None)
+    # her rule 8 Dec 2026 (SKILL.md rule 20): ONE new Short a day, scheduled public at 3:00 PM New York -
+    # publish_at is honoured again (future time -> private + publishAt; past/empty -> public now).
     now = datetime.datetime.now(datetime.timezone.utc)
     status = {"privacyStatus": "public", "selfDeclaredMadeForKids": True,
               "containsSyntheticMedia": True, "embeddable": True}

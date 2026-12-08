@@ -1,5 +1,21 @@
 # Crayon Babies — the daily Short (her rule 10 Nov 2026, option B: 2 clips per long video + new Shorts in the empty slots)
 
+**ONE SHORT A DAY AT 3:00 PM NEW YORK (her rule, 8 Dec 2026 – replaces the 2-slots-a-day plan and the "publish at once" part of the 24 Nov rule for new Shorts).**
+Asked "should we pick other times? there are no views", she chose: ONE strong new Short per day, public at **3:00 PM New York** (after school; 11 PM Baghdad).
+- **Slot-1 run (before 07:00 NY): makes NO new Short.** Only `python3 backlog.py` (queue is empty since 8 Dec → nothing). Append
+  `{"time":..,"status":"skipped: one Short per day (her rule 8 Dec) – today's Short comes from the slot-2 run"}` to `log/videos.jsonl`,
+  commit + push, push notification only one line ("No morning Short – today's Short will be scheduled for 3 PM NY"). Spend NO credits.
+- **Slot-2 run (07:00 NY or later): makes the day's ONE Short** exactly as in the recipe below (song first, ~100 credits, all checks),
+  with `"publish_at"` = **today 15:00 America/New_York converted to UTC** (e.g. `2026-12-09T20:00:00Z` in winter). `upload_ready.py`
+  uploads it PRIVATE with a YouTube schedule (publishAt) – it goes public at 3 PM; if the run finishes after 3 PM it is public at once.
+  Push notification: "Scheduled for 3:00 PM NY: <title> – <link>".
+- **Topic of the day (LEARNING.md calendar, one column per day):** Mon = numbers & counting · Tue = feelings & kindness · Wed = animals &
+  sounds · Thu = letters (A–Z series) · Fri = family & friends · Sat = "What's Missing?" · Sun = seasonal / holiday story. Series
+  continue in order; the other column's topics (habits, safety, routines, science, colors/shapes, opposites) may be used when a day's
+  idea would repeat a recent video.
+- Quality over quantity: hook in the first second, clear learning goal, the picture never stops – every day.
+- Long videos (Friday / Sunday) are unchanged.
+
 **(DONE/OBSOLETE – kept for history) ONE-TIME UPLOAD – Monday 23 Nov 2026 (her explicit request in chat, Sun 22 Nov 2026: "نزلوا بكره ولا تعملوا سكاجول نزلوا بنفس الوقت" = "upload it tomorrow, no schedule, publish it at the same moment"; offered "the morning run uploads it ~8:45 AM New York, public at once", she answered "تمام").**
 This is her rule-18 `--her-ok` request for ONE specific video – the Friday long video `jobs/2026-11-20-mv-count-pumpkins.json`
 ("Wow! A Little Pumpkin! 🎃 Count to 5 with Baby Jimmy | Nursery Rhymes & Kids Songs | Crayon Babies"). Nothing else changes.

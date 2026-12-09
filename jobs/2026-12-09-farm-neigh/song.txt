@@ -1,0 +1,11 @@
+[0.0:3.0] Wow! A little horse!
+[3.0:6.0] Neigh, neigh! The horse says neigh!
+[6.0:9.0] Gallop, gallop! Gallop with me!
+[9.0:12.0] Cock-a-doodle-doo! A rooster, too!
+[12.0:15.0] Flap your wings! Flap, flap, flap!
+[15.0:18.0] Hee-haw, hee-haw! The donkey says hee-haw!
+[18.0:20.0] Who says neigh? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:25.0] The horse! Neigh, neigh! Yay!
+[25.0:28.0] Neigh! Cock-a-doodle-doo! Hee-haw!
+[28.0:30.0] Bye bye, friends!

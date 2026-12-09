@@ -1,0 +1,51 @@
+{
+ "pitched_instruments": [],
+ "drum_kit": false,
+ "voices_claps_handdrum_only": true,
+ "transcript": [
+  {
+   "t": 0.0,
+   "text": "Wow, a little horse."
+  },
+  {
+   "t": 3.1,
+   "text": "Neigh, neigh, the horse says neigh."
+  },
+  {
+   "t": 6.3,
+   "text": "Gallop, gallop, gallop with me."
+  },
+  {
+   "t": 9.3,
+   "text": "Cock-a-doodle-doo, a rooster too."
+  },
+  {
+   "t": 12.3,
+   "text": "Flap your wings, flap, flap, flap."
+  },
+  {
+   "t": 15.2,
+   "text": "Hee-haw, hee-haw, the donkey says hee-haw."
+  },
+  {
+   "t": 18.3,
+   "text": "Who says neigh? Hmm?"
+  },
+  {
+   "t": 20.3,
+   "text": "Mm, mm, mm, mm, mm."
+  },
+  {
+   "t": 22.4,
+   "text": "The horse! Neigh, neigh, yay!"
+  },
+  {
+   "t": 25.4,
+   "text": "Neigh! Cock-a-doodle-doo! Hee-haw!"
+  },
+  {
+   "t": 28.1,
+   "text": "Bye-bye, friends!"
+  }
+ ]
+}

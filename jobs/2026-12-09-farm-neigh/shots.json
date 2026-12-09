@@ -1,0 +1,15 @@
+{
+ "shot1": "https://r2.vibevideo.app/viewmax/creations/2026-12-09/video/be69a675-b82d-40cc-8611-9ba46513a2e0.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-09/video/3d9076c9-f56f-4732-a615-a1d65b5a5520.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-09/video/cd3cddc2-ed3d-42bc-9d8a-b0a98451d4d1.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-09/video/e4835c42-cf97-4a29-9dd2-bc8a8086f704.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-09/video/4106ae11-d033-411e-8859-59cf1968210e.mp4",
+ "frames": {
+  "f1": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c1.jpg",
+  "f3": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c3.jpg",
+  "f4": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c4.jpg",
+  "f5": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c5.jpg",
+  "f6": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c6.jpg",
+  "f2_unused": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-09-farm-neigh/frames/c2.jpg"
+ }
+}

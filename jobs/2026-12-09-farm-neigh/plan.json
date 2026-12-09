@@ -1,0 +1,83 @@
+{
+ "idea": "Animals & their sounds #5 – NEW farm animals (Wednesday = animals, her rule 8 Dec; GRANDMA'S FARM at the red barn's stable half-door, Jimmy in HOME onesie): hook 'Wow! A little horse!' – the top half of the red stable door is open and a little brown pony pops its head out right beside Jimmy's face, big gasp; 'Neigh, neigh! The horse says neigh!' + copy-me 'Gallop, gallop! Gallop with me!' (Jimmy bounces); a rooster hops onto the door ledge – 'Cock-a-doodle-doo! A rooster, too!' + copy-me 'Flap your wings! Flap, flap, flap!'; a little grey donkey with very long ears pokes out – 'Hee-haw, hee-haw! The donkey says hee-haw!'; question to the viewer 'Who says neigh? Hmm?' (2 s humming pause) – 'The horse! Neigh, neigh! Yay!'; review 'Neigh! Cock-a-doodle-doo! Hee-haw!'. Loop: the same barn-door framing, now pony, donkey and rooster together, bye-bye wave.",
+ "video": "ready/2026-12-09-farm-neigh.mp4",
+ "title": "Wow! A Little Horse! 🐴 Who Says Neigh? Animal Sounds with Baby Jimmy | Crayon Babies",
+ "description": "Wow! A little horse pops out of the red barn door! 🐴 Baby Jimmy visits Grandma's farm and meets three new animal friends – a little horse, a rooster and a donkey – and sings their sounds: neigh, cock-a-doodle-doo and hee-haw!\n\n🎬 What happens in this video:\n🐴 Surprise! A little horse says \"Neigh, neigh!\" – gallop with Jimmy!\n🐓 A rooster hops up: \"Cock-a-doodle-doo!\" – flap your wings!\n🫏 A little donkey with long ears says \"Hee-haw, hee-haw!\"\n🤔 Who says neigh? Shout the answer with Jimmy!\n👋 Neigh! Cock-a-doodle-doo! Hee-haw! Bye bye, friends!\n\n📚 Kids learn: farm animals and their sounds • horse – neigh • rooster – cock-a-doodle-doo • donkey – hee-haw\n\n🎶 Voices only: children singing, humming and clapping with a soft hand drum – no other musical instruments.\n\nA fun sing-along cartoon for toddlers and preschoolers about farm animals and the sounds they make, with copy-me actions and a question to answer.\n\nKids cartoon • Nursery rhymes • Animal sounds for kids • Farm animals for toddlers • Learn English for kids • Baby songs\n\n🔔 Subscribe to Crayon Babies for new stories and songs every day!",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ],
+ "publish_at": "2026-12-09T20:00:00Z",
+ "publish_note": "her rule 8 Dec 2026 (TASK_PROMPT_MUSIC.md top + SKILL rule 20): one Short a day, public at 3:00 PM New York = 20:00 UTC (the scheduled prompt's 13:30 slot time is older)",
+ "viewmax_credits_used": 100,
+ "short": true,
+ "star": "Jimmy",
+ "slot": 2,
+ "variety": {
+  "place": "GRANDMA'S FARM",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie with yellow star, barefoot) – matches the sheet best (1 Nov lesson; OUTDOOR got copied back to the onesie on the 4 Nov farm short)",
+  "last_places": [
+   "DR. HANA'S CLINIC",
+   "THE MALL",
+   "HOUSE OUTSIDE"
+  ]
+ },
+ "learning_goal": "Name three new farm animals and their sounds: horse – neigh, rooster – cock-a-doodle-doo, donkey – hee-haw.",
+ "learning": {
+  "goal": "Name three new farm animals and their sounds: horse – neigh, rooster – cock-a-doodle-doo, donkey – hee-haw.",
+  "target_words": [
+   "horse – neigh",
+   "rooster – cock-a-doodle-doo",
+   "donkey – hee-haw"
+  ],
+  "shown_how": "one animal at a time pops out of the red barn's stable half-door right beside Jimmy's face (pony, then rooster on the door ledge, then donkey with very long ears), then all three together for the question and the bye-bye loop",
+  "song_repeats": "neigh x3 at 0:03, x1 0:18, x2 0:22, x1 0:25 (7x); cock-a-doodle-doo 0:09 + 0:25; hee-haw x3 0:15 + 0:25",
+  "interactive_moment": "0:18 'Who says neigh? Hmm?' – humming pause 20.3-22.3 (judged twice) – answer 'The horse! Neigh, neigh! Yay!' 22.3 on the horse cut + confetti + cheer",
+  "fact_check": "horse says neigh, rooster (male, red comb, curly tail) says cock-a-doodle-doo, donkey (grey, long ears) says hee-haw – standard English animal sounds; exactly one of each animal; none of the three repeats an animal from earlier animal videos (cow, sheep, hen, lamb, pig, duck, frog, bird, elephant, monkey, lion, penguin, seal, owl)",
+  "modeling": "Jimmy is friendly and gentle with the animals, nothing touches him, he copies the animals playfully",
+  "toddler_fit": "one baby, three big friendly animals, one place, simple words, bright calm farm",
+  "mechanics": [
+   "surprise hook: a horse pops out of the barn door",
+   "copy-me: gallop, gallop! / flap your wings!",
+   "say it with me: the animal sounds",
+   "interactive pause: Who says neigh?"
+  ]
+ },
+ "calendar": "Wednesday – animals & sounds (her 8 Dec one-Short-a-day calendar); animals & their sounds #5",
+ "story_order": [
+  {
+   "thing": "rooster",
+   "absent": "cuts with shot1",
+   "present": "from 0:09"
+  },
+  {
+   "thing": "donkey",
+   "absent": "before 0:15",
+   "present": "from 0:15"
+  }
+ ],
+ "shots": [
+  {
+   "role": "HOOK pony pops out + gallop (shot1, also the answer cuts)",
+   "frame": "f1"
+  },
+  {
+   "role": "rooster + flap your wings",
+   "frame": "f3"
+  },
+  {
+   "role": "donkey hee-haw (Jimmy eyes closed laughing after 0.6 s -> donkey-only crops)",
+   "frame": "f4"
+  },
+  {
+   "role": "question: who says neigh? all three",
+   "frame": "f5"
+  },
+  {
+   "role": "LOOP ENDING bye-bye, all three",
+   "frame": "f6"
+  }
+ ],
+ "notes": "C1 = 20 credits per 10 s shot, so 5 shots (100 credits) and no new sound effects; f2 (gallop frame) generated but not animated – the hook clip has bouncing for the gallop line. C1 re-framed shot1 wider with blue blobs at the feet -> cropped above the knees (zoom 1.45). Frames: Nano Banana 2 via Gemini API (gimg.py), 0 ViewMax credits."
+}

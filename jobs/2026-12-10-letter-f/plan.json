@@ -1,0 +1,84 @@
+{
+ "idea": "Letters & first words #6 – Letter F (Thursday = letters, her rule 8 Dec; SUNNY PARK at the edge of the duck pond, Ava in HOME yellow dress sitting on the grass beside a big flat round grey stone): hook 'Wow! Look! A big letter F!' – a big chunky orange foam letter F pops up on the stone right beside Baby Ava's face with sparkles, big gasp; chorus 'F, F, F! Fff, fff, fff!'; 'F is for frog! Hop, hop, hop!' (a little green frog hops up onto the top of the F) + copy-me 'Hop like a frog! Hop with me!' (frog hands, bouncing); 'F is for flower! Pretty and pink!' (a big pink flower grows up beside her face) + copy-me 'Sniff, sniff, sniff! Sniff with me!'; question to the viewer 'Frog and flower... what letter? Hmm?' (2 s humming pause) – 'F! F! F! Yay!' + cheer + confetti; review 'F says fff, fff, fff!'. Loop: the hook framing again, frog on the F and the pink flower beside her, bye-bye wave.",
+ "lesson": "The letter F: its name, its sound 'fff' and two F words – frog and flower.",
+ "calendar": "Thursday 10 Dec 2026, New York 08:41 = slot 2; her 8 Dec one-Short-a-day calendar: Thu = letters (A–Z). Series A, B, C, D, E (3 Dec) -> F.",
+ "place": "SUNNY PARK (reference park.jpg): grass at the duck pond's edge, big flat grey stone; ducks, bridge and tree soft behind",
+ "star": "Ava",
+ "variety": {
+  "place": "SUNNY PARK",
+  "star": "Ava",
+  "outfit": "HOME (yellow dress, pink shoes) – matches the sheet",
+  "last_places": [
+   "GRANDMA'S FARM",
+   "DR. HANA'S CLINIC",
+   "THE MALL"
+  ]
+ },
+ "characters": [
+  "BABY AVA: a cute chubby 1-year-old baby girl with short fluffy curly brown hair, one small curly ponytail on top with a sparkly pink star hair clip, big brown eyes, rosy cheeks. wearing a soft yellow dress with ruffle sleeves and a small pink flower, and pink baby shoes with bows."
+ ],
+ "supporting_objects": "BIG LETTER F (chunky orange foam capital F), THE FROG (round bright green cartoon frog), THE PINK FLOWER (five round pink petals, yellow middle) – one each; prompts/common.txt",
+ "shots": [
+  {
+   "role": "HOOK – F pops up on the stone, wow gasp",
+   "frame": "f1"
+  },
+  {
+   "role": "ITEM 1 FROG – frog on top of the F, frog hands (f2 = edit of f3 with the flower removed, so the frog never hides the F)",
+   "frame": "f2"
+  },
+  {
+   "role": "ITEM 2 FLOWER – pink flower beside her face, sniff",
+   "frame": "f3"
+  },
+  {
+   "role": "QUESTION – F, frog, flower; thinking finger",
+   "frame": "f4"
+  },
+  {
+   "role": "LOOP ENDING – edit of f1, bye-bye wave",
+   "frame": "f5"
+  }
+ ],
+ "story_order": {
+  "letter F": "from shot 1",
+  "frog": "absent shot 1, from shot 2",
+  "flower": "absent shots 1-2, from shot 3",
+  "all three": "shots 3-5"
+ },
+ "learning": {
+  "goal": "Recognise the letter F, say its sound 'fff' and two F words: frog and flower.",
+  "target_words": [
+   "F",
+   "fff",
+   "frog",
+   "flower"
+  ],
+  "shown_how": "one big orange 3D foam letter F (upright, not mirrored – checked in every frame and on the clip sheets), then the frog on top of it, then the pink flower; no other letters anywhere",
+  "song_repeats": "F: 0:00, 0:02 x3, 0:06, 0:12, 0:22 x3, 0:24; fff: 0:05 x3, 0:24 x3; frog 0:06, 0:09, 0:18; flower 0:12, 0:18",
+  "interactive_moment": "0:18.0 'Frog and flower... what letter? Hmm?' – humming pause 20.3–22.1 (judge transcript) – 22.1 'F! F! F! Yay!' + cheer + confetti",
+  "copy_me": "'Hop like a frog! Hop with me!' (0:09) and 'Sniff, sniff, sniff! Sniff with me!' (0:15)",
+  "fact_check": "frog and flower both start with /f/; F upright with both arms to the right; exactly one frog, one flower, one F",
+  "modeling": "Ava is gentle with the frog and the flower (sniffs it, does not pick it)",
+  "toddler_fit": "one baby, sunny park, cute frog, simple words, nothing scary",
+  "mechanics": [
+   "surprise hook: the letter F pops up",
+   "say it with me: F, fff",
+   "copy-me: hop like a frog / sniff",
+   "interactive pause: what letter?"
+  ]
+ },
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 2, 30.3 s, gemini-flash-latest judge clean twice; take 1 judged clean 3 of 4 (one run heard synth/bass) -> not used",
+  "lyrics_file": "song_prompt.txt"
+ },
+ "frames_note": "all 5 frames Nano Banana 2 via Gemini API (gimg.py), 0 ViewMax credits; face side-by-side with eva.png OK; C1 input = 1080x1920 crops cN.jpg (raw GitHub URLs)",
+ "credits": "C1 768P 8 s x 5 = 80; no redo, no new sound effects",
+ "sfx_new": [],
+ "title": "Wow! A Big Letter F! 🐸 F Is for Frog & Flower | Learn ABC with Baby Ava | Crayon Babies",
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

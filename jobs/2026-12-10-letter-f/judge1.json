@@ -1,0 +1,59 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Wow, look! A big letter F."
+    },
+    {
+      "t": 2.5,
+      "text": "F, F, F"
+    },
+    {
+      "t": 5.0,
+      "text": "F, f, f"
+    },
+    {
+      "t": 6.3,
+      "text": "F is for frog"
+    },
+    {
+      "t": 7.7,
+      "text": "Hop, hop"
+    },
+    {
+      "t": 9.1,
+      "text": "Hop like a frog, hop with me"
+    },
+    {
+      "t": 12.1,
+      "text": "F is for flower, pretty and pink"
+    },
+    {
+      "t": 15.1,
+      "text": "Sniff, sniff, sniff, sniff with me"
+    },
+    {
+      "t": 18.0,
+      "text": "Frog and flower, what letter?"
+    },
+    {
+      "t": 20.3,
+      "text": "Hmm, mm-hmm-hmm"
+    },
+    {
+      "t": 22.1,
+      "text": "F, F, F, yay!"
+    },
+    {
+      "t": 24.3,
+      "text": "F says f, f, f"
+    },
+    {
+      "t": 27.2,
+      "text": "Bye-bye friends!"
+    }
+  ]
+}

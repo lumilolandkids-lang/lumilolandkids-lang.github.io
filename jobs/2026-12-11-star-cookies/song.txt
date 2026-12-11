@@ -1,0 +1,11 @@
+[0.0:3.0] Poof! Flour on my nose!
+[3.0:6.0] Baking with Daddy! Yum, yum, yum!
+[6.0:9.0] Stir, stir, stir! Round and round!
+[9.0:12.0] Stir with me! Round and round!
+[12.0:15.0] Press, press, press! A star cookie!
+[15.0:18.0] Daddy bakes them. Wait, wait, wait!
+[18.0:20.0] Who gets a cookie? Hmm?
+[20.0:22.0] Hmm-hmm, hmm-hmm...
+[22.0:24.0] Daddy! One for Daddy! Yay!
+[24.0:27.0] One for Daddy, one for me!
+[27.0:30.0] Bye bye, friends!

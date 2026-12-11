@@ -1,0 +1,47 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Poof, flour on my nose"
+    },
+    {
+      "t": 3.1,
+      "text": "Baking with Daddy, yum, yum, yum"
+    },
+    {
+      "t": 6.1,
+      "text": "Stir, stir, stir, round and round"
+    },
+    {
+      "t": 9.2,
+      "text": "Stir with me, round and round"
+    },
+    {
+      "t": 12.2,
+      "text": "Press, press, press, a star cookie"
+    },
+    {
+      "t": 15.3,
+      "text": "Daddy bakes them, wait, wait, wait"
+    },
+    {
+      "t": 18.3,
+      "text": "Who gets a cookie? Hm? Uh-huh, uh-huh"
+    },
+    {
+      "t": 22.0,
+      "text": "Daddy, one for Daddy"
+    },
+    {
+      "t": 24.3,
+      "text": "Yay! One for Daddy, one for me"
+    },
+    {
+      "t": 27.6,
+      "text": "Bye-bye, friends!"
+    }
+  ]
+}

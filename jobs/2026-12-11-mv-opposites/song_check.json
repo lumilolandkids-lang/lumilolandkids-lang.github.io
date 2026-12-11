@@ -1,0 +1,174 @@
+{
+ "run1": {
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+   {
+    "t": 0.5,
+    "text": "Wow, a big, big apple!"
+   },
+   {
+    "t": 5.0,
+    "text": "Big and little"
+   },
+   {
+    "t": 7.6,
+    "text": "Hot and cold"
+   },
+   {
+    "t": 10.3,
+    "text": "Opposites, opposites, here we go"
+   },
+   {
+    "t": 15.2,
+    "text": "Loud and quiet, clap with me"
+   },
+   {
+    "t": 18.7,
+    "text": "Opposites, opposites, one, two, three"
+   },
+   {
+    "t": 23.3,
+    "text": "Big, big, big, a big apple"
+   },
+   {
+    "t": 26.5,
+    "text": "Stretch your arms out, big, big, big"
+   },
+   {
+    "t": 29.8,
+    "text": "Little, little, a little apple"
+   },
+   {
+    "t": 33.1,
+    "text": "Tiny, tiny hands, little, little, little"
+   },
+   {
+    "t": 36.6,
+    "text": "Hot, hot, hot, my cocoa is hot"
+   },
+   {
+    "t": 39.7,
+    "text": "Wait and blow, blow, blow, blow"
+   },
+   {
+    "t": 43.1,
+    "text": "Cold, cold, cold, the ice is cold"
+   },
+   {
+    "t": 46.2,
+    "text": "Shiver with me, brr, brr, brr"
+   },
+   {
+    "t": 50.0,
+    "text": "Big and little"
+   },
+   {
+    "t": 52.8,
+    "text": "Hot and cold"
+   },
+   {
+    "t": 55.4,
+    "text": "Opposites, opposites, here we go"
+   },
+   {
+    "t": 59.9,
+    "text": "Loud and quiet, clap with me"
+   },
+   {
+    "t": 63.8,
+    "text": "Opposites, opposites, one, two, three"
+   },
+   {
+    "t": 67.8,
+    "text": "Clap your hands loud, loud, loud"
+   },
+   {
+    "t": 71.1,
+    "text": "Clap, clap, clap so loud, loud, loud"
+   },
+   {
+    "t": 75.3,
+    "text": "Shh, shh, shh, quiet, quiet"
+   },
+   {
+    "t": 79.1,
+    "text": "Tiny claps, quiet, quiet, shh"
+   },
+   {
+    "t": 83.1,
+    "text": "Big and little, arms out wide"
+   },
+   {
+    "t": 86.8,
+    "text": "Hot and cold, brr, brr, brr"
+   },
+   {
+    "t": 90.9,
+    "text": "Loud and quiet, shh, shh, shh"
+   },
+   {
+    "t": 94.6,
+    "text": "Opposites, I know them all"
+   },
+   {
+    "t": 100.2,
+    "text": "Clap, clap, clap your hands"
+   },
+   {
+    "t": 103.5,
+    "text": "Big and little, hot and cold"
+   },
+   {
+    "t": 106.8,
+    "text": "La, la, la, la, la, la"
+   },
+   {
+    "t": 110.1,
+    "text": "Big apple, little apple, which one is big? Hmm?"
+   },
+   {
+    "t": 119.3,
+    "text": "This one! The big apple! Yay!"
+   },
+   {
+    "t": 124.2,
+    "text": "You did it! Yay!"
+   },
+   {
+    "t": 128.2,
+    "text": "Big and little"
+   },
+   {
+    "t": 130.8,
+    "text": "Hot and cold"
+   },
+   {
+    "t": 133.5,
+    "text": "Opposites, opposites, here we go"
+   },
+   {
+    "t": 137.9,
+    "text": "Loud and quiet, clap with me"
+   },
+   {
+    "t": 141.9,
+    "text": "Opposites, opposites, one, two, three"
+   },
+   {
+    "t": 146.0,
+    "text": "Bye-bye, friends, bye-bye, apples"
+   },
+   {
+    "t": 150.3,
+    "text": "Big and little, bye-bye"
+   }
+  ]
+ },
+ "run2": {
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true
+ }
+}

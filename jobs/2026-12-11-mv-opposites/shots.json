@@ -1,0 +1,31 @@
+{
+ "shot1": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/a19537ac-a37a-46f1-ae12-587402ce8479.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/7c357a68-ccb5-4c35-ac81-b3d531aa6462.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/9469cd1c-2fdc-4d76-aac3-39a577e890f5.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/49f67867-d9f1-4ef2-85b1-a0b7989cc4f5.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/a953890e-a20e-4855-98fd-ffeaa837204c.mp4",
+ "shot6": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/adbed73f-2b69-47da-998b-9fd1c695428a.mp4",
+ "shot7": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/56d49cad-5dfc-4f31-8826-9cbd7e71446c.mp4",
+ "shot8": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/c723d3f8-bc6d-48af-952e-c618e60b4eab.mp4",
+ "shot9": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/7c959180-4896-468f-8916-f79ff05b103e.mp4",
+ "shot10": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/164f2f0c-987c-4c34-929b-8a0ffe861cf7.mp4",
+ "shot11": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/4f0e4e2b-cce8-41d2-8163-297d3efe1818.mp4",
+ "shot12": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/3f578ad3-100a-4bd2-af01-656d37e20601.mp4",
+ "shot13": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/video/5476c3bb-6c0d-4b7a-ac60-5228fb5b64ec.mp4",
+ "note": "shot10 = first C1 try of f10 (3rd apple appeared - not used); shot13 = its frames-to-video redo",
+ "frames": {
+  "f1": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f1.jpg",
+  "f2": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f2.jpg",
+  "f3": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f3.jpg",
+  "f4": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f4.jpg",
+  "f5": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f5.jpg",
+  "f6": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f6.jpg",
+  "f7": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f7.jpg",
+  "f8": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f8.jpg",
+  "f9": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f9.jpg",
+  "f10": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f10.jpg",
+  "f11": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f11.jpg",
+  "f12": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-11-mv-opposites/frames/f12.jpg",
+  "f1_viewmax_original": "https://r2.vibevideo.app/viewmax/creations/2026-12-11/image/a9088d9b-03e0-421d-8d93-e4af8841e1d5.jpg"
+ }
+}

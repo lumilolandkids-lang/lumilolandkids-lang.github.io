@@ -1,0 +1,67 @@
+{
+ "idea": "Opposites (Friday school readiness, long 2:38 learning song) in the KITCHEN (Jimmy in HOME onesie, sitting in the blue baby high chair at the round white table): hook 'Wow! A big, big apple!' – a big shiny red apple rolls across the table and stops right beside his face with sparkles, big gasp; chorus 'Big and little, hot and cold! Opposites, opposites, here we go! Loud and quiet, clap with me! Opposites, opposites, one, two, three!'; BIG ('Stretch your arms out! Big, big, big!') / LITTLE (a tiny apple on his palm, 'Tiny, tiny hands!'); HOT (a light blue mug of cocoa with steam, 'Wait and blow! Blow, blow, blow!') / COLD (a glass bowl of ice cubes, 'Shiver with me! Brrr!'); LOUD (big claps) / QUIET ('Shh, shh, shh!', tiny claps); recap; clap break; question 'Big apple, little apple! Which one is big? Hmm?' (pause) – 'This one! The big apple! Yay!'; final chorus; loop: the hook framing with the big apple, 'Bye bye, friends! Bye bye, apples!'.",
+ "star": "Jimmy",
+ "place": "KITCHEN",
+ "outfit": "HOME",
+ "variety": {
+  "place": "KITCHEN",
+  "star": "Jimmy",
+  "last_places": [
+   "SUNNY PARK",
+   "GRANDMA'S FARM",
+   "DR. HANA'S CLINIC",
+   "THE MALL",
+   "LITTLE STARS NURSERY",
+   "HOUSE OUTSIDE"
+  ]
+ },
+ "learning": {
+  "goal": "Name three pairs of opposites: big – little, hot – cold, loud – quiet.",
+  "target_words": [
+   "big",
+   "little",
+   "hot",
+   "cold",
+   "loud",
+   "quiet"
+  ],
+  "shown_how": "A big apple (as big as his head) and a little apple (fist size) side by side; a steaming mug of cocoa (hot) and a bowl of ice cubes with frosty mist (cold); big wide claps (loud) and a finger-to-lips shh with tiny claps (quiet).",
+  "song_repeats": "Each opposite word 3x in its verse + in all 3 choruses + the recap (6+ times each).",
+  "interactive_moment": "110.1 s 'Big apple, little apple! Which one is big? Hmm?' – hummed pause ~114–119 s – answer 119.3 s 'This one! The big apple! Yay!'",
+  "fact_check": "2 apples in review/answer frames (counted; C1 clip s10 added a 3rd apple -> redone as frames-to-video s13, 2 apples); cocoa steams (hot), ice cubes frosty (cold).",
+  "modeling": "Wait and blow on hot cocoa, never touching the hot mug; copy-me: stretch arms wide, tiny hands, shiver, loud claps, quiet shh.",
+  "toddler_fit": "simple words, one pair at a time, bright calm kitchen, faces big, nothing scary"
+ },
+ "story_order": {
+  "big apple": "from hook (s1)",
+  "little apple": "from LITTLE verse (s5, 29.8 s) on",
+  "cocoa": "HOT verse only (s6)",
+  "ice": "COLD verse only (s7)",
+  "two apples in a row": "recap/question/answer (s13, s11)",
+  "chorus shots s2/s3/s8/s9": "empty table"
+ },
+ "song": {
+  "file": "song.mp3",
+  "length_s": 157.97,
+  "recipe": "5 lyria-3-clip-preview parts (A1,B2,C2,D2,E2), each judged clean twice; assembled A1[0-22.89] B2 A1[5.02-22.89] C2 D2[0.5-30.32] A1[5.02-22.89] E2[16.48-28.94]"
+ },
+ "shots": {
+  "s1": "f1 hook big apple, gasp + wave (8s)",
+  "s2": "f2 chorus clapping (8s)",
+  "s3": "f3 chorus arms up (7s)",
+  "s4": "f4 BIG arms wide (7s)",
+  "s5": "f5 LITTLE apple on palm (7s)",
+  "s6": "f6 HOT blow on cocoa (7s)",
+  "s7": "f7 COLD shiver + ice (7s)",
+  "s8": "f8 LOUD claps (7s)",
+  "s9": "f9 QUIET shh (7s)",
+  "s10": "f10 review – UNUSED (C1 added a 3rd apple)",
+  "s13": "f10 review redo, frames-to-video first=last (7s)",
+  "s11": "f11 answer cheer, frames-to-video (7s)",
+  "s12": "f12 loop wave bye, frames-to-video (7s)"
+ },
+ "playlist": [
+  "Crayon Babies Songs",
+  "Learn with Crayon Babies"
+ ]
+}

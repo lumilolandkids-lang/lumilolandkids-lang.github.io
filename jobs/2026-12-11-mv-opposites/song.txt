@@ -1,0 +1,14 @@
+Song: "Big and Little, Hot and Cold (Opposites Song)" - 2:38, ONE little boy voice, a cappella (voices, humming, claps, hand drum).
+Built from five Lyria lyria-3-clip-preview parts (song_parts/P_*.txt; 2 takes each = 10 takes). Takes A2, B1, C1 were judged by
+gemini-flash-latest to contain synth/bass/brass/drum kit (at least once) -> discarded. Used takes A1, B2, C2, D2, E2 were each judged
+clean twice (judge.py). The assembled song.mp3 was judged clean in 2 of 2 runs (song_check.json).
+Assembly (each part loudnorm -14 LUFS, 30 ms fade-in / 80 ms fade-out, final 1.2 s fade, limiter), cut points at quiet gaps (RMS minima):
+  0.00  A1  0.00-22.89  hook "Wow! A big, big apple!" (0-5.0) + chorus 1 (5.0-22.9)
+ 22.89  B2  0.00-26.54  verse 1 BIG / LITTLE (22.9-36.4) + verse 2 HOT / COLD (36.4-49.4)
+ 49.43  A1  5.02-22.89  chorus 2 (49.4-67.3)
+ 67.30  C2  0.00-30.52  verse 3 LOUD (67.3-75) / QUIET (75-82.6) + recap "Big and little! Hot and cold! Loud and quiet! Opposites! I know them all!" (82.6-97.8)
+ 97.82  D2  0.50-30.32  clap break (97.8-109.8), question "Big apple, little apple! Which one is big? Hmm?" (110-114),
+                        hummed pause ~114-119, answer "This one! The big apple! Yay! You did it! Yay!" (119.3-127.6)
+127.64  A1  5.02-22.89  final chorus (127.6-145.5)
+145.51  E2 16.48-28.94  outro "Bye bye, friends! Bye bye, apples! Big and little! Bye bye!"
+Chorus: "Big and little, hot and cold! / Opposites, opposites, here we go! / Loud and quiet, clap with me! / Opposites, opposites, one, two, three!"

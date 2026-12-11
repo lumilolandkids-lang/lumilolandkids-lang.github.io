@@ -1,0 +1,86 @@
+{
+ "idea": "Family & friends (Friday, her rule 8 Dec; KITCHEN, Jimmy in HOME light blue onesie in his blue high chair + Daddy Tom in KITCHEN outfit): hook 'Poof! Flour on my nose!' – a little puff of white flour bursts out of the big light blue mixing bowl and leaves a white dot on Jimmy's nose, big funny gasp + giggle; 'Baking with Daddy! Yum, yum, yum!'; 'Stir, stir, stir! Round and round!' (Jimmy stirs the dough, Daddy Tom kneels beside him drawing circles in the air) + copy-me 'Stir with me! Round and round!'; 'Press, press, press! A star cookie!' (Jimmy presses a yellow star cookie cutter into the flat dough); 'Daddy bakes them. Wait, wait, wait!' (the grown-up does the oven – never shown); question to the viewer 'Who gets a cookie? Hmm?' (2 s humming pause) – 'Daddy! One for Daddy! Yay!' (Jimmy offers a golden star cookie to Daddy) + cheer; 'One for Daddy, one for me!'. Loop: the hook framing again – bowl, flour dot on the nose, now a golden star cookie in his hand, bye-bye wave.",
+ "lesson": "Help your family and share: stir, press, wait – then 'One for Daddy, one for me!'",
+ "calendar": "Friday 11 Dec 2026, New York 08:42 = slot 2; her 8 Dec one-Short-a-day calendar: Fri = family & friends. Earlier family Shorts: Daddy's birthday cupcake/card (20 Nov), match the socks with Daddy (4 Dec) – baking and sharing is new. Long video today = Opposites (different topic).",
+ "place": "KITCHEN (reference kitchen.jpg): round white table, blue baby high chair, pastel yellow fridge with crayon drawings soft behind",
+ "star": "Jimmy",
+ "variety": {
+  "place": "KITCHEN",
+  "star": "Jimmy",
+  "outfit": "HOME (light blue onesie, matches the sheet); Daddy KITCHEN (light green sweater + navy apron)",
+  "last_places": [
+   "SUNNY PARK",
+   "GRANDMA'S FARM",
+   "DR. HANA'S CLINIC"
+  ]
+ },
+ "characters": [
+  "BABY JIMMY: a cute chubby 1-year-old baby boy with fluffy curly ginger hair, big blue eyes, light freckles, rosy cheeks. wearing a light blue short-sleeve onesie with a small yellow star, barefoot.",
+  "DADDY: a friendly young father in 3D Pixar style, short dark brown curly hair, a short neat dark brown beard, warm brown eyes, thick eyebrows, big happy smile. wearing a light green sweater with a navy blue apron."
+ ],
+ "supporting_objects": "THE BOWL (big round light blue mixing bowl, pale cream dough, wooden spoon), THE STAR CUTTER (one plain yellow star cutter), THE STAR COOKIES (plain golden-brown five-pointed stars) – prompts/common.txt",
+ "shots": [
+  {
+   "role": "HOOK – poof! flour puff, white dot on the nose, gasp + giggle (Jimmy alone)",
+   "frame": "c1"
+  },
+  {
+   "role": "STEP 1 STIR – Jimmy stirs the dough, Daddy Tom beside him circles his hand (copy-me)",
+   "frame": "c2"
+  },
+  {
+   "role": "STEP 2 PRESS – yellow star cutter pressed into the flat dough (Jimmy alone)",
+   "frame": "c3"
+  },
+  {
+   "role": "STEP 3 SHARE + QUESTION – Jimmy offers one star cookie to Daddy, one on the plate",
+   "frame": "c4"
+  },
+  {
+   "role": "LOOP ENDING – edit of the hook frame: bowl, flour dot, star cookie in hand, bye-bye wave",
+   "frame": "c5"
+  }
+ ],
+ "story_order": {
+  "flour puff": "shot 1 only",
+  "flour dot on nose": "from shot 1 on",
+  "Daddy": "shots 2 and 4 only",
+  "star cutter": "shot 3 only",
+  "baked star cookies": "absent shots 1-3, from shot 4 (baking happens off-screen – 'Daddy bakes them' line), shot 5 one cookie in hand"
+ },
+ "learning": {
+  "goal": "Help your family in the kitchen and share: stir, press a star, wait – 'One for Daddy, one for me!'",
+  "target_words": [
+   "stir",
+   "star cookie",
+   "Daddy",
+   "one for Daddy, one for me"
+  ],
+  "shown_how": "one big light blue bowl with dough and a wooden spoon (stirring), one yellow star cutter in flat dough, then exactly two golden star cookies (one offered to Daddy, one on the plate)",
+  "song_repeats": "stir 0:06 x3, 0:09; round and round 0:06, 0:09; star cookie 0:12; cookie 0:18; Daddy 0:03, 0:15, 0:22 x2, 0:24; one for Daddy 0:22, 0:24",
+  "interactive_moment": "0:18.3 'Who gets a cookie? Hmm?' – humming pause ~20.0-22.0 (judge transcript) – 22.0 'Daddy! One for Daddy! Yay!' + cheer",
+  "copy_me": "'Stir with me! Round and round!' (0:09) – arms stir round and round; clap along on 'Yay!'",
+  "fact_check": "exactly one bowl, one star cutter; exactly 2 star cookies in shot 4 (counted in the frame), 1 in shot 5; stars are five-pointed",
+  "modeling": "Jimmy helps, waits patiently while the GROWN-UP bakes (no oven/stove shown, a child never touches the oven) and shares the first cookie with Daddy; nobody touches Jimmy",
+  "toddler_fit": "one baby + Daddy, cozy kitchen, simple words, funny gentle flour surprise, nothing scary",
+  "mechanics": [
+   "surprise hook: poof! flour on my nose",
+   "copy-me: stir with me, round and round",
+   "interactive pause: who gets a cookie?",
+   "say it with me: one for Daddy, one for me"
+  ]
+ },
+ "song": {
+  "model": "lyria-3-clip-preview",
+  "take": "take 1, 30.5 s, gemini-flash-latest judge clean twice (no pitched instruments, no drum kit), transcript matches the lyrics",
+  "lyrics_file": "song_prompt.txt"
+ },
+ "frames_note": "Nano Banana 2 via Gemini API (gimg.py), 0 ViewMax credits. f1 first try, side-by-side with jimmy.png OK; f2 re-edited once (spoon was outside the bowl), f4 re-made from f2 (first try had 3 cookies); Daddy side-by-side with tom.png OK. C1 input = 1080x1920 crops cN.jpg (raw GitHub URLs).",
+ "sfx_new": [],
+ "playlist": [
+  "Crayon Babies Songs",
+  "Good Habits for Kids"
+ ],
+ "title": "Poof! Flour on My Nose! 🍪 Baking Star Cookies with Baby Jimmy & Daddy | Crayon Babies",
+ "credits": "C1 768P 8 s x 5 = 80; no redo, no new sound effects"
+}

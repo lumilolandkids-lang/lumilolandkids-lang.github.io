@@ -1,0 +1,257 @@
+{
+ "workdir": "runs/2026-12-11-star-cookies",
+ "out": "final.mp4",
+ "song": "jobs/2026-12-11-star-cookies/song.mp3",
+ "song_start": 0.0,
+ "cuts": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "dur": 1.2,
+   "speed": 0.9,
+   "y": 0.35,
+   "push": [
+    1.1,
+    1.3
+   ]
+  },
+  {
+   "shot": 1,
+   "start": 1.4,
+   "dur": 1.6,
+   "y": 0.3,
+   "push": [
+    1.35,
+    1.15
+   ]
+  },
+  {
+   "shot": 1,
+   "start": 2.95,
+   "dur": 1.35,
+   "zoom": 1.25,
+   "y": 0.3
+  },
+  {
+   "shot": 2,
+   "start": 0.2,
+   "dur": 1.9,
+   "zoom": 1.05,
+   "y": 0.3
+  },
+  {
+   "shot": 2,
+   "start": 2.1,
+   "dur": 1.9,
+   "zoom": 1.3,
+   "x": 0.15,
+   "y": 0.35
+  },
+  {
+   "shot": 2,
+   "start": 4.0,
+   "dur": 1.9,
+   "zoom": 1.12,
+   "y": 0.3
+  },
+  {
+   "shot": 2,
+   "start": 5.9,
+   "dur": 2.0,
+   "zoom": 1.3,
+   "x": 0.25,
+   "y": 0.35
+  },
+  {
+   "shot": 3,
+   "start": 0.4,
+   "dur": 2.5,
+   "zoom": 1.05,
+   "y": 0.5
+  },
+  {
+   "shot": 3,
+   "start": 2.9,
+   "dur": 0.6,
+   "zoom": 1.05,
+   "y": 0.5
+  },
+  {
+   "shot": 3,
+   "start": 4.6,
+   "dur": 1.7,
+   "zoom": 1.1,
+   "y": 0.35
+  },
+  {
+   "shot": 3,
+   "start": 6.3,
+   "dur": 1.32,
+   "zoom": 1.25,
+   "y": 0.3
+  },
+  {
+   "shot": 4,
+   "start": 0.0,
+   "dur": 2.0,
+   "y": 0.2,
+   "push": [
+    1.2,
+    1.4
+   ]
+  },
+  {
+   "shot": 4,
+   "start": 2.0,
+   "dur": 1.8,
+   "x": 0.2,
+   "y": 0.25,
+   "push": [
+    1.3,
+    1.5
+   ]
+  },
+  {
+   "shot": 4,
+   "start": 4.0,
+   "dur": 2.2,
+   "zoom": 1.2,
+   "y": 0.2
+  },
+  {
+   "shot": 4,
+   "start": 6.2,
+   "dur": 1.7,
+   "zoom": 1.35,
+   "x": 0.6,
+   "y": 0.2
+  },
+  {
+   "shot": 5,
+   "start": 0.3,
+   "dur": 2.0,
+   "zoom": 1.08,
+   "y": 0.35
+  },
+  {
+   "shot": 5,
+   "start": 3.0,
+   "dur": 2.5,
+   "zoom": 1.2,
+   "y": 0.3
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/magic_poof.mp3",
+   "cut": 0,
+   "offset": 0.0,
+   "vol": 0.4,
+   "max": 0.9
+  },
+  {
+   "file": "sfx/sparkle_chime.mp3",
+   "cut": 8,
+   "offset": 0.05,
+   "vol": 0.3,
+   "max": 0.8
+  },
+  {
+   "file": "sfx/sparkle_chime.mp3",
+   "cut": 11,
+   "offset": 0.05,
+   "vol": 0.3,
+   "max": 0.8
+  },
+  {
+   "file": "sfx/question_boing.mp3",
+   "cut": 11,
+   "offset": 1.3,
+   "vol": 0.5,
+   "max": 0.62
+  },
+  {
+   "file": "sfx/toddlers_cheer_clap.mp3",
+   "cut": 13,
+   "offset": 0.05,
+   "vol": 0.6,
+   "max": 2.0
+  }
+ ],
+ "bounce": {
+  "amp": 0.03,
+  "ranges": [
+   [
+    2.9,
+    12.0
+   ],
+   [
+    22.1,
+    27.5
+   ]
+  ]
+ },
+ "vfx": [
+  {
+   "type": "sparkle",
+   "cut": 0,
+   "offset": 0.1,
+   "x": 0.5,
+   "y": 0.62,
+   "arc": [
+    -60,
+    60
+   ],
+   "size": 0.2
+  },
+  {
+   "type": "sparkle",
+   "cut": 8,
+   "offset": 0.05,
+   "x": 0.5,
+   "y": 0.6,
+   "arc": [
+    -60,
+    60
+   ],
+   "size": 0.22
+  },
+  {
+   "type": "sparkle",
+   "cut": 11,
+   "offset": 0.1,
+   "x": 0.58,
+   "y": 0.4,
+   "arc": [
+    -60,
+    60
+   ],
+   "size": 0.18
+  },
+  {
+   "type": "confetti",
+   "cut": 13,
+   "offset": 0.0,
+   "keep_out": [
+    0.45,
+    0.38,
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "type": "hearts",
+   "cut": 14,
+   "offset": 0.3,
+   "x": 0.62,
+   "y": 0.92
+  },
+  {
+   "type": "hearts",
+   "cut": 16,
+   "offset": 0.6,
+   "x": 0.85,
+   "y": 0.85
+  }
+ ]
+}

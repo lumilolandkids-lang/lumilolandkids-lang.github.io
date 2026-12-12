@@ -1,0 +1,10 @@
+[0.0:3.0] Oh no! My house has no door!
+[3.0:6.0] A red roof... a blue window...
+[6.0:8.0] What's missing? Hmm?
+[10.0:13.0] A door! A door! My house needs a door!
+[13.0:16.0] Magic crayon, draw with me! A big brown door!
+[16.0:19.0] Knock, knock, knock! Open the door!
+[19.0:22.0] Knock with me! Knock, knock, knock!
+[22.0:25.0] A roof, a window, and a door!
+[25.0:27.0] Hello, house! Now I can go in!
+[27.0:30.0] Bye bye, house! Bye bye, friends!

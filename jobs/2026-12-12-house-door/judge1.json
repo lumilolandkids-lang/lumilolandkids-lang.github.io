@@ -1,0 +1,67 @@
+{
+  "pitched_instruments": [],
+  "drum_kit": false,
+  "voices_claps_handdrum_only": true,
+  "transcript": [
+    {
+      "t": 0.0,
+      "text": "Oh no, my house has no door"
+    },
+    {
+      "t": 3.0,
+      "text": "A red roof, a blue window"
+    },
+    {
+      "t": 6.0,
+      "text": "What's missing?"
+    },
+    {
+      "t": 10.0,
+      "text": "A door, a door, my house needs a door"
+    },
+    {
+      "t": 13.0,
+      "text": "Magic crayon, draw with me"
+    },
+    {
+      "t": 14.5,
+      "text": "A big brown door"
+    },
+    {
+      "t": 16.0,
+      "text": "Knock, knock, knock"
+    },
+    {
+      "t": 17.5,
+      "text": "Open the door"
+    },
+    {
+      "t": 19.0,
+      "text": "Knock with me"
+    },
+    {
+      "t": 20.5,
+      "text": "Knock, knock, knock"
+    },
+    {
+      "t": 22.0,
+      "text": "A roof, a window, and a door"
+    },
+    {
+      "t": 25.0,
+      "text": "Hello, house!"
+    },
+    {
+      "t": 26.5,
+      "text": "Now I can go in"
+    },
+    {
+      "t": 27.5,
+      "text": "Bye-bye house!"
+    },
+    {
+      "t": 29.0,
+      "text": "Bye-bye friends!"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "idea": "\"What's Missing?\" #6 (AVA'S ROOM, Ava in HOME yellow dress on the fluffy flower-shaped rug beside a big white paper taped low on the soft pink wall): Baby Ava's toddler crayon drawing of a yellow HOUSE with a red roof and a blue window – but it has NO DOOR ('Oh no! My house has no door!'); 'A red roof... a blue window...'; Ava points at the empty spot and asks the viewer 'What's missing? Hmm?' (2 s humming pause) – 'A door! A door! My house needs a door!'; 'Magic crayon, draw with me! A big brown door!' – the glowing brown magic crayon draws the door line by line; chorus + copy-me 'Knock, knock, knock! Open the door!' / 'Knock with me! Knock, knock, knock!'; review 'A roof, a window, and a door!'; 'Hello, house! Now I can go in!'. Loop: the hook framing again with the door drawn, 'Bye bye, house! Bye bye, friends!'.",
+ "lesson": "Look carefully and spot what is missing: a house has a roof, a window and a door – and we knock on the door.",
+ "calendar": "Saturday (her rule 8 Dec: Sat = \"What's Missing?\"), slot 2 = the day's one Short. Series #6 after kitty tail 30 Oct, car wheel 14 Nov, snowman nose 21 Nov, bunny ear 28 Nov, sun rays 5 Dec. 'house with no door' is on the bible's Next list.",
+ "place": "AVA'S ROOM (reference image ava-room.jpg)",
+ "star": "Ava",
+ "variety": {"place": "AVA'S ROOM", "star": "Ava", "outfit": "HOME (soft yellow dress with ruffle sleeves and a small pink flower, pink shoes)", "last_places": ["KITCHEN", "KITCHEN", "SUNNY PARK"]},
+ "characters": ["BABY AVA: a cute chubby 1-year-old baby girl with short fluffy curly brown hair, one small curly ponytail on top with a sparkly pink star hair clip, big brown eyes, rosy cheeks. wearing a soft yellow dress with ruffle sleeves and a small pink flower, and pink baby shoes with bows."],
+ "supporting": "THE CRAYON HOUSE (see prompts/common.txt) + THE MAGIC CRAYON (big chunky crayon that glows, brown).",
+ "learning": {
+  "goal": "Spot the missing part: the crayon house has no door; Ava draws it – a house has a roof, a window and a door.",
+  "target_words": ["house", "door", "roof", "window"],
+  "shown_how": "Hook/question: a big yellow crayon house with a red roof and a blue window but NO door, beside Ava's face; shot 3 the glowing brown magic crayon draws the door; shots 4-5 the house with its brown door, Ava knocks on it and waves.",
+  "song_repeats": "door 0:00, 0:10 (x3), 0:13, 0:16, 0:22 = 7x · house 0:00, 0:10, 0:25, 0:27 · roof 0:03, 0:22 · window 0:03, 0:22 · knock 0:16 (x3), 0:19 (x4)",
+  "interactive_moment": "0:06 'What's missing? Hmm?' + ~7.4-10.0 humming-only pause -> 0:10 'A door! A door!' + cheer",
+  "copy_me": "knock, knock, knock with a little fist (0:16-0:22), wave bye-bye",
+  "fact_check": "f0/f3b/f4 house with roof, window and brown door; f1/f2/f3 NO door, plain yellow fill; f3 crayon tip on the empty yellow spot, nothing drawn; red roof, blue window, brown door, yellow house; no letters or numbers anywhere.",
+  "modeling": "Ava notices what is missing and fixes it herself by drawing; knocking before going in; no wrong behaviour.",
+  "toddler_fit": "Simple words, one baby, soft daylight, big clear drawing beside her face, nothing scary."
+ },
+ "fun_mechanics": ["surprise hook: the house has no door", "interactive pause: What's missing?", "say-it-with-me: door / knock", "copy-me: knock, knock, knock", "Magic crayon, draw with me! + loop ending + Bye bye, friends!"],
+ "story_order": {"door": "absent shots 1-2 (frames-to-video, same frame first and last), drawn in shot 3 (frames-to-video f3 crayon on the empty spot -> f3b door finished), present shots 4-5"},
+ "image_model": "Nano Banana 2 (gemini-3.1-flash-image) via Gemini API, 0 ViewMax credits: f0 base (full house + bye wave) -> f1 hook = edit of f0 (door removed + gasp) -> f2 (point, hmm?) and f3 (magic crayon on the empty spot) edits of f1; f3b (door drawn) and f4 (knock) edits of f0. All first try; face side-by-side with eva.png OK.",
+ "shots": [
+  {"role": "HOOK – no door, gasp", "frame": "f1 (frames-to-video f1->f1 8s)"},
+  {"role": "QUESTION What's missing? point", "frame": "f2 (frames-to-video f2->f2 8s)"},
+  {"role": "magic crayon draws the door", "frame": "f3 -> f3b (frames-to-video 8s)"},
+  {"role": "copy-me knock, knock, knock", "frame": "f4 (image-to-video 8s)"},
+  {"role": "LOOP ENDING bye-bye", "frame": "f0 (image-to-video 8s)"}
+ ],
+ "song": {"model": "lyria-3-clip-preview", "song_start": 0.0, "vocals": "one little girl solo", "note": "take 1, 30.7 s, judged clean twice by gemini-flash-latest; pause 7.4-10.0"},
+ "title": "Oh No! My House Has No Door! 🏠 What's Missing? | Learn with Baby Ava | Crayon Babies",
+ "playlist": ["Crayon Babies Songs", "Learn with Crayon Babies"]
+}

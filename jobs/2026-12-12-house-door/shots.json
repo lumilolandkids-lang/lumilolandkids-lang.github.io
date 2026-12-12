@@ -1,0 +1,16 @@
+{
+ "shot1": "https://r2.vibevideo.app/viewmax/creations/2026-12-12/video/6ac67e3a-fb87-43dd-8d2b-047c5ab54cf0.mp4",
+ "shot2": "https://r2.vibevideo.app/viewmax/creations/2026-12-12/video/fca6fcdf-e9b1-4ca1-8831-04befd67c990.mp4",
+ "shot3": "https://r2.vibevideo.app/viewmax/creations/2026-12-12/video/929da67b-1b96-4790-a759-9ab1cc36fba7.mp4",
+ "shot4": "https://r2.vibevideo.app/viewmax/creations/2026-12-12/video/4d8c1fea-3786-4ac7-850c-e7a73121d4e6.mp4",
+ "shot5": "https://r2.vibevideo.app/viewmax/creations/2026-12-12/video/fc1584f1-4a94-4de5-bc6f-d22a817cb5ae.mp4",
+ "frames": {
+  "f0": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f0.jpg",
+  "f1": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f1.jpg",
+  "f2": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f2.jpg",
+  "f3": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f3.jpg",
+  "f3b": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f3b.jpg",
+  "f4": "https://raw.githubusercontent.com/lumilolandkids-lang/lumilolandkids-lang.github.io/autopilot/jobs/2026-12-12-house-door/frames/c_f4.jpg"
+ },
+ "note": "s1 f1->f1, s2 f2->f2, s3 f3->f3b frames-to-video 8s; s4 f4, s5 f0 image-to-video 8s (768P 9:16). s4 first 4.4 s = back view (unused), front view after internal cut at 4.5 s."
+}

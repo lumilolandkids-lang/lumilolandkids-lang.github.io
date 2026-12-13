@@ -1,0 +1,50 @@
+{
+ "hook": {
+  "file": "runs/compile/2026-12-06-snowman/final.mp4",
+  "start": 0.0,
+  "dur": 4.0
+ },
+ "title": "This Week's Songs!",
+ "episodes": [
+  {
+   "file": "runs/compile/2026-12-06-snowman/final.mp4",
+   "title": "Big, Middle, Little Snowman"
+  },
+  {
+   "file": "runs/compile/2026-12-07-teddy-countdown/final.mp4",
+   "title": "Five Little Teddies"
+  },
+  {
+   "file": "runs/compile/2026-11-24-colors-crayons/final.mp4",
+   "title": "Blue, Orange and Purple Crayons"
+  },
+  {
+   "file": "runs/compile/2026-12-10-letter-f/final.mp4",
+   "title": "F Is for Frog and Flower"
+  },
+  {
+   "file": "runs/compile/2026-12-09-farm-neigh/final.mp4",
+   "title": "Who Says Neigh?"
+  },
+  {
+   "file": "runs/compile/2026-12-12-house-door/final.mp4",
+   "title": "My House Has No Door!"
+  },
+  {
+   "file": "runs/compile/2026-11-23-wash-hands/final.mp4",
+   "title": "Wash Your Messy Hands"
+  },
+  {
+   "file": "runs/compile/2026-12-07-drink-water/final.mp4",
+   "title": "My Flower Is Thirsty!"
+  },
+  {
+   "file": "runs/compile/2026-12-08-teddy-kind/final.mp4",
+   "title": "Teddy Is Sad - Be Kind"
+  },
+  {
+   "file": "runs/compile/2026-12-11-star-cookies/final.mp4",
+   "title": "Star Cookies with Daddy"
+  }
+ ]
+}
